@@ -7,11 +7,11 @@
     },
     "geometries": 998,
     "geometryShards": 7,
-    "published": 1747,
-    "upstream": 1765
+    "published": 1748,
+    "upstream": 1766
   },
-  "generatedAt": "2026-11-16T15:36:21.611Z",
+  "generatedAt": "2026-11-23T17:58:19.914Z",
   "source": "https://osmlab.github.io/editor-layer-index/imagery.geojson",
-  "sourceCommit": "1bfbd5f1af485530abd2991b776c7ddf2c0ae3b7",
-  "sourceVersion": "W/\"6afa9fef-66d263\""
+  "sourceCommit": "87d659e5349f6f43f59cf63813bcede88c7eb788",
+  "sourceVersion": "W/\"6afeaa58-66d690\""
 }

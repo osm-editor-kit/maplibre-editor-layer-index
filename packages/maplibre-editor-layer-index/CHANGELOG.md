@@ -1,5 +1,21 @@
 # @osm-editor-kit/maplibre-editor-layer-index
 
+## 1.0.4
+
+### Patch Changes
+
+- Update Editor Layer Index data ([`1bfbd5f`](https://github.com/osmlab/editor-layer-index/commit/1bfbd5f1af485530abd2991b776c7ddf2c0ae3b7) → [`87d659e`](https://github.com/osmlab/editor-layer-index/commit/87d659e5349f6f43f59cf63813bcede88c7eb788), [compare](https://github.com/osmlab/editor-layer-index/compare/1bfbd5f1af485530abd2991b776c7ddf2c0ae3b7...87d659e5349f6f43f59cf63813bcede88c7eb788)).
+
+  Upstream commits:
+  - [`9f16a18`](https://github.com/osmlab/editor-layer-index/commit/9f16a183a04fd772b5b4a17ac08e8e2d30d195b2) Bump peter-evans/create-pull-request from 8.1.2 to 8.1.3 ([#3113](https://github.com/osmlab/editor-layer-index/pull/3113))
+  - [`87d659e`](https://github.com/osmlab/editor-layer-index/commit/87d659e5349f6f43f59cf63813bcede88c7eb788) Update US OH Lorain to 2025 images ([#3117](https://github.com/osmlab/editor-layer-index/pull/3117))
+
+  ### Added (1)
+  - **Lorain County Orthoimagery (2025)** (`Lorain_OH_2025`) — [source](https://github.com/osmlab/editor-layer-index/blob/87d659e5349f6f43f59cf63813bcede88c7eb788/sources/north-america/us/oh/Lorain_OH_2025.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/87d659e5349f6f43f59cf63813bcede88c7eb788/sources/north-america/us/oh/Lorain_OH_2025.geojson)
+
+  ### Updated (1)
+  - **Lorain County Orthoimagery (2024)** (`Lorain_OH_2024`) — [source](https://github.com/osmlab/editor-layer-index/blob/87d659e5349f6f43f59cf63813bcede88c7eb788/sources/north-america/us/oh/Lorain_OH_2024.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/87d659e5349f6f43f59cf63813bcede88c7eb788/sources/north-america/us/oh/Lorain_OH_2024.geojson)
+
 ## 1.0.3
 
 ### Patch Changes

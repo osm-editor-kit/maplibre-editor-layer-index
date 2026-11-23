@@ -4153,13 +4153,38 @@
     "attributionText": "Lorain County, State of Ohio",
     "attributionUrl": "https://www.loraincountyohio.gov/",
     "endDate": "2024",
-    "icon": "https://www.loraincountyauditor.com/gis/images/auditordisplayseal2014.png",
+    "group": {
+      "id": "lorain-county-orthoimagery",
+      "label": "2024",
+      "name": "Lorain County Orthoimagery",
+      "order": 0
+    },
+    "icon": "https://loraincountyauditor.gov/media/logo.png",
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/oh/Lorain.pdf",
     "startDate": "2024",
     "tiles": [
       "https://tiles.arcgis.com/tiles/vGBb7WYV10mOJRNM/arcgis/rest/services/2024_Spring_Aerials/MapServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://tiles.arcgis.com/tiles/vGBb7WYV10mOJRNM/arcgis/rest/services/2024_Spring_Aerials/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Lorain_OH_2025": {
+    "attributionHtml": "<a href=\"https://www.loraincountyohio.gov/\" target=\"_blank\" rel=\"noopener\">Lorain County, State of Ohio</a>",
+    "attributionText": "Lorain County, State of Ohio",
+    "attributionUrl": "https://www.loraincountyohio.gov/",
+    "endDate": "2025",
+    "group": {
+      "id": "lorain-county-orthoimagery",
+      "label": "2025",
+      "name": "Lorain County Orthoimagery",
+      "order": 1
+    },
+    "icon": "https://loraincountyauditor.gov/media/logo.png",
+    "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/oh/Lorain.pdf",
+    "startDate": "2025",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/vGBb7WYV10mOJRNM/arcgis/rest/services/2025_Spring_Aerial/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/vGBb7WYV10mOJRNM/arcgis/rest/services/2025_Spring_Aerial/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Los_Alamos_2018": {
     "attributionHtml": "<a href=\"https://www.losalamosnm.us/Services/Property-and-Taxes/GIS-and-Maps/Geographic-Information-System-Services\" target=\"_blank\" rel=\"noopener\">Los Alamos County GIS Services</a>",

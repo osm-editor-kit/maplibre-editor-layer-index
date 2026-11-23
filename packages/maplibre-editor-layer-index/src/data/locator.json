@@ -19200,8 +19200,8 @@
           41.55263
         ]
       ],
-      "best": true,
-      "category": "photo",
+      "best": false,
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -19212,6 +19212,32 @@
       "id": "Lorain_OH_2024",
       "maxzoom": 21,
       "name": "Lorain County Orthoimagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.35035,
+          41.06255,
+          -81.86847,
+          41.55263
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "ad22a06f31eb6ca7",
+      "id": "Lorain_OH_2025",
+      "maxzoom": 21,
+      "name": "Lorain County Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
