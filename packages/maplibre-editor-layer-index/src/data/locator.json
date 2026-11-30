@@ -2011,6 +2011,32 @@
         "CH"
       ],
       "geometryId": "1a564a95ec0c4a83",
+      "id": "Bern-Orthofoto-2026",
+      "minzoom": 4,
+      "name": "Stadt Bern 10cm (2026)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          7.28119,
+          46.91497,
+          7.50426,
+          46.99605
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "CH"
+      ],
+      "geometryId": "1a564a95ec0c4a83",
       "id": "Bern-Orthofotos",
       "minzoom": 4,
       "name": "Stadt Bern 10cm (2023)",
@@ -3258,7 +3284,7 @@
           50.41611
         ]
       ],
-      "best": true,
+      "best": false,
       "category": "photo",
       "continents": [
         "europe"
@@ -20149,6 +20175,35 @@
         "RU"
       ],
       "geometryId": "987299d2da4db1a1",
+      "id": "LV_ADDRESSES",
+      "name": "Addresses and streets, Latvia",
+      "overlay": true,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          20.99133,
+          55.66146,
+          28.26703,
+          58.10487
+        ]
+      ],
+      "best": false,
+      "category": "other",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "BY",
+        "EE",
+        "LT",
+        "LV",
+        "RU"
+      ],
+      "geometryId": "987299d2da4db1a1",
       "id": "LV_CADASTRAL",
       "name": "Cadastral map, Latvia",
       "overlay": true,
@@ -20224,7 +20279,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "europe"
       ],
@@ -20237,7 +20292,7 @@
       ],
       "geometryId": "987299d2da4db1a1",
       "id": "LV_ORTOFOTO_C4",
-      "name": "Orthophoto (2010-2011), 1:5000, Latvia",
+      "name": "Orthophoto 4th cycle (2010–2011), 1:5000, Latvia",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -20253,7 +20308,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "europe"
       ],
@@ -20266,7 +20321,65 @@
       ],
       "geometryId": "987299d2da4db1a1",
       "id": "LV_ORTOFOTO_C5",
-      "name": "Orthophoto (2013-2015), 1:5000, Latvia",
+      "name": "Orthophoto 5th cycle (2013–2015), 1:5000, Latvia",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          20.99133,
+          55.66766,
+          28.26565,
+          58.10487
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "BY",
+        "EE",
+        "LT",
+        "LV",
+        "RU"
+      ],
+      "geometryId": "050c80ae30638d7b",
+      "id": "LV_ORTOFOTO_C6",
+      "name": "Orthophoto 6th cycle (2016–2018), 1:5000, Latvia",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          20.99133,
+          55.66766,
+          28.26565,
+          58.10487
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "BY",
+        "EE",
+        "LT",
+        "LV",
+        "RU"
+      ],
+      "geometryId": "050c80ae30638d7b",
+      "id": "LV_ORTOFOTO_C7",
+      "name": "Orthophoto 7th cycle (2019–2021), Latvia",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -20294,8 +20407,8 @@
         "RU"
       ],
       "geometryId": "050c80ae30638d7b",
-      "id": "LV_ORTOFOTO_C6",
-      "name": "Orthophoto (2016–2018), 1:5000, Latvia",
+      "id": "LV_ORTOFOTO_C8",
+      "name": "Orthophoto 8th cycle (2022–2024), Latvia",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -20324,7 +20437,36 @@
       ],
       "geometryId": "987299d2da4db1a1",
       "id": "LV_TERRAIN_LIDAR_LGIA",
-      "name": "Digital terrain model (2013–2019), LĢIA, Latvia",
+      "name": "Digital terrain model 1st cycle (2013–2019), LĢIA, Latvia",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          20.99133,
+          55.66146,
+          28.26703,
+          58.10487
+        ]
+      ],
+      "best": false,
+      "category": "elevation",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "BY",
+        "EE",
+        "LT",
+        "LV",
+        "RU"
+      ],
+      "geometryId": "987299d2da4db1a1",
+      "id": "LV_TERRAIN_LIDAR_LGIA_2",
+      "name": "Digital terrain model 1st/2nd cycle combined, LĢIA, Latvia",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -20545,6 +20687,215 @@
       "id": "Maine_2021",
       "maxzoom": 21,
       "name": "Maine Orthoimagery Program (2021)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -70.82456,
+          44.91848,
+          -70.62189,
+          45.03583
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "25230d796f28636d",
+      "id": "Maine_Rangeley_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Rangeley (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -70.8747,
+          43.3331,
+          -70.64124,
+          43.49479
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "1266fb162639d971",
+      "id": "Maine_Sanford_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Sanford (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -69.76503,
+          44.68054,
+          -69.5743,
+          44.83021
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "3f0984ce608b4b91",
+      "id": "Maine_Skowhegan_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Skowhegan (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -70.37312,
+          43.59526,
+          -70.21006,
+          43.6604
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "dd183cc89f0e7956",
+      "id": "Maine_SouthPortland_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: South Portland (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -70.72695,
+          43.25953,
+          -70.52326,
+          43.39494
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "8ace8ac51ed86a2f",
+      "id": "Maine_Wells_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Wells (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -67.94542,
+          45.66313,
+          -67.77247,
+          45.79172
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "CA",
+        "US"
+      ],
+      "geometryId": "6b06bd6685c64b7e",
+      "id": "Maine_Weston_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Weston (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -70.34838,
+          44.56761,
+          -70.13058,
+          44.67697
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "806ce4d65a117efa",
+      "id": "Maine_Wilton_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Wilton (2022)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -70.49027,
+          43.69557,
+          -70.32088,
+          43.89082
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "8d9c787d4c249b28",
+      "id": "Maine_Windham_2022",
+      "maxzoom": 21,
+      "name": "Maine Orthoimagery Program: Windham (2022)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -39015,6 +39366,33 @@
       "id": "rio2022",
       "minzoom": 4,
       "name": "Rio Mosaico 2022",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -43.8121,
+          -23.09163,
+          -43.08564,
+          -22.72164
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "south-america"
+      ],
+      "countryCodes": [
+        "BR"
+      ],
+      "geometryId": "c022699316ca677d",
+      "id": "rio2024",
+      "maxzoom": 20,
+      "minzoom": 6,
+      "name": "Rio Mosaico 2024",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,

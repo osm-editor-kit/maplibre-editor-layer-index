@@ -724,6 +724,29 @@
     ],
     "urlTemplate": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_elevation01_de_ms_wms/MapServer/WMSServer?LAYERS=LDTM50CM_LTRELIEF_883&STYLES=default&FORMAT=image/jpeg&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
+  "Bern-Orthofoto-2026": {
+    "attributionHtml": "<a href=\"https://map.bern.ch/geoportal/#/produkt/Orthofoto_2026\" target=\"_blank\" rel=\"noopener\">Geoinformation Stadt Bern</a>",
+    "attributionText": "Geoinformation Stadt Bern",
+    "attributionUrl": "https://map.bern.ch/geoportal/#/produkt/Orthofoto_2026",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:2056",
+      "EPSG:4326"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "stadt-bern-10cm",
+      "label": "2026",
+      "name": "Stadt Bern 10cm",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Permission_City_of_Berne_Orthophotos",
+    "startDate": "2026",
+    "tiles": [
+      "https://map.bern.ch/arcgis/services/Geoportal/Orthofoto_2026/MapServer/WmsServer?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=0&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    ],
+    "urlTemplate": "https://map.bern.ch/arcgis/services/Geoportal/Orthofoto_2026/MapServer/WmsServer?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=0&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+  },
   "Bern-Orthofotos": {
     "attributionHtml": "<a href=\"https://map.bern.ch/geoportal/#/produkt/Orthofoto_2023\" target=\"_blank\" rel=\"noopener\">Geoinformation Stadt Bern</a>",
     "attributionText": "Geoinformation Stadt Bern",
@@ -735,6 +758,12 @@
       "EPSG:4326"
     ],
     "endDate": "2023",
+    "group": {
+      "id": "stadt-bern-10cm",
+      "label": "2023",
+      "name": "Stadt Bern 10cm",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Permission_City_of_Berne_Orthophotos",
     "startDate": "2023",
     "tiles": [
@@ -7644,21 +7673,37 @@
     ],
     "urlTemplate": "https://geodaten.ludwigshafen.de/wms/luftbild_2022?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=4B1281A1EBD54D74897B3DDA16F00006&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
+  "LV_ADDRESSES": {
+    "attributionHtml": "Data: VZD (Valsts zemes dienests); WMS service: LVM (Latvijas valsts meži)",
+    "attributionText": "Data: VZD (Valsts zemes dienests); WMS service: LVM (Latvijas valsts meži)",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:3059",
+      "EPSG:3857",
+      "EPSG:10306"
+    ],
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Attribution/vzd.gov.lv_explicit_permission",
+    "tiles": [
+      "https://geoserver.lvmgeo.lv/wmsvector62531a9bfcfa4015856924e94076a179?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Adreses_celu_tikls&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    ],
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wmsvector62531a9bfcfa4015856924e94076a179?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Adreses_celu_tikls&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+  },
   "LV_CADASTRAL": {
     "attributionHtml": "Data: VZD (Valsts zemes dienests); WMS service: LVM (Latvijas valsts meži)",
     "attributionText": "Data: VZD (Valsts zemes dienests); WMS service: LVM (Latvijas valsts meži)",
     "availableProjections": [
+      "CRS:84",
       "EPSG:3059",
       "EPSG:3857",
-      "EPSG:4326"
+      "EPSG:10306"
     ],
     "endDate": "2022-01-11",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Attribution/vzd.gov.lv_explicit_permission",
     "startDate": "2022-01-11",
     "tiles": [
-      "https://lvmgeoserver.lvm.lv/geoserver/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=publicwfs:Kadastra_karte&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://geoserver.lvmgeo.lv/wmsvector62531a9bfcfa4015856924e94076a179?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Kadastra_karte&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://lvmgeoserver.lvm.lv/geoserver/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=publicwfs:Kadastra_karte&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wmsvector62531a9bfcfa4015856924e94076a179?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=Kadastra_karte&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "LV_ORTOFOTO_C1": {
     "attributionHtml": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0) and WMS service.",
@@ -7696,95 +7741,132 @@
     "attributionHtml": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "attributionText": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "availableProjections": [
+      "CRS:84",
       "EPSG:3059",
       "EPSG:3857",
-      "EPSG:4326"
+      "EPSG:10306"
     ],
     "endDate": "2011-12-31",
-    "group": {
-      "id": "orthophoto-1-5000-latvia",
-      "label": "2010-2011",
-      "name": "Orthophoto, 1:5000, Latvia",
-      "order": 0
-    },
     "licenseUrl": "https://www.lgia.gov.lv/en/color-orthophoto-map-2010-2011-cycle-4",
     "startDate": "2010-01-01",
     "tiles": [
-      "https://lvmgeoserver.lvm.lv/geoserver/ows?LAYERS=public:Orto_4cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_4cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
     ],
-    "urlTemplate": "https://lvmgeoserver.lvm.lv/geoserver/ows?LAYERS=public:Orto_4cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_4cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
   "LV_ORTOFOTO_C5": {
     "attributionHtml": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "attributionText": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "availableProjections": [
+      "CRS:84",
       "EPSG:3059",
       "EPSG:3857",
-      "EPSG:4326"
+      "EPSG:10306"
     ],
     "endDate": "2015-12-31",
-    "group": {
-      "id": "orthophoto-1-5000-latvia",
-      "label": "2013-2015",
-      "name": "Orthophoto, 1:5000, Latvia",
-      "order": 1
-    },
     "licenseUrl": "https://www.lgia.gov.lv/en/color-orthophoto-map-2013-2015-cycle-5",
     "startDate": "2013-01-01",
     "tiles": [
-      "https://lvmgeoserver.lvm.lv/geoserver/ows?LAYERS=public:Orto_5cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_5cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
     ],
-    "urlTemplate": "https://lvmgeoserver.lvm.lv/geoserver/ows?LAYERS=public:Orto_5cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_5cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
   "LV_ORTOFOTO_C6": {
     "attributionHtml": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "attributionText": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "availableProjections": [
+      "CRS:84",
       "EPSG:3059",
       "EPSG:3857",
-      "EPSG:4326"
+      "EPSG:10306"
     ],
     "endDate": "2018-12-31",
-    "group": {
-      "id": "orthophoto-1-5000-latvia",
-      "label": "2016–2018",
-      "name": "Orthophoto, 1:5000, Latvia",
-      "order": 2
-    },
     "licenseUrl": "https://www.lgia.gov.lv/en/color-orthophoto-map-2016-2018-cycle-6",
     "startDate": "2016-01-01",
     "tiles": [
-      "https://lvmgeoserver.lvm.lv/geoserver/ows?LAYERS=public:Orto_LKS&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_6cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
     ],
-    "urlTemplate": "https://lvmgeoserver.lvm.lv/geoserver/ows?LAYERS=public:Orto_LKS&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_6cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+  },
+  "LV_ORTOFOTO_C7": {
+    "attributionHtml": "Orthophoto: LĢIA (Latvian Geospatial Information Agency). WMS service is provided by LVM (Latvian State Forestry).",
+    "attributionText": "Orthophoto: LĢIA (Latvian Geospatial Information Agency). WMS service is provided by LVM (Latvian State Forestry).",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:3059",
+      "EPSG:3857",
+      "EPSG:10306"
+    ],
+    "endDate": "2021-12-31",
+    "licenseUrl": "https://www.lgia.gov.lv/lv/7-cikla-ortofotokartes-0",
+    "startDate": "2019-01-01",
+    "tiles": [
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_7cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+    ],
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_7cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+  },
+  "LV_ORTOFOTO_C8": {
+    "attributionHtml": "Orthophoto: LĢIA (Latvian Geospatial Information Agency). WMS service is provided by LVM (Latvian State Forestry).",
+    "attributionText": "Orthophoto: LĢIA (Latvian Geospatial Information Agency). WMS service is provided by LVM (Latvian State Forestry).",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:3059",
+      "EPSG:3857",
+      "EPSG:10306"
+    ],
+    "endDate": "2024-12-31",
+    "licenseUrl": "https://www.lgia.gov.lv/en/8-cikla-2022-2024-gads-ortofotokartes",
+    "startDate": "2022-01-01",
+    "tiles": [
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_8cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+    ],
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?LAYERS=Orto_8cikls&STYLES=&FORMAT=image/vnd.jpeg-png8&TRANSPARENT=true&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
   "LV_TERRAIN_LIDAR_LGIA": {
     "attributionHtml": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "attributionText": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "availableProjections": [
+      "CRS:84",
       "EPSG:3059",
       "EPSG:3857",
-      "EPSG:4326"
+      "EPSG:10306"
     ],
     "licenseUrl": "https://www.lgia.gov.lv/en/Digitālais reljefa modelis",
     "tiles": [
-      "https://lvmgeoserver.lvm.lv/geoserver/ows?width=256&height=256&bbox={bbox-epsg-3857}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs=EPSG:3857&layers=public:ZemeLKS"
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?width=256&height=256&bbox={bbox-epsg-3857}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs=EPSG:3857&layers=Zeme_1cikls"
     ],
-    "urlTemplate": "https://lvmgeoserver.lvm.lv/geoserver/ows?width={width}&height={height}&bbox={bbox}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs={proj}&layers=public:ZemeLKS"
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?width={width}&height={height}&bbox={bbox}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs={proj}&layers=Zeme_1cikls"
+  },
+  "LV_TERRAIN_LIDAR_LGIA_2": {
+    "attributionHtml": "Data: LĢIA (Latvian Geospatial Information Agency). WMS service is provided by LVM (Latvian State Forestry).",
+    "attributionText": "Data: LĢIA (Latvian Geospatial Information Agency). WMS service is provided by LVM (Latvian State Forestry).",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:3059",
+      "EPSG:3857",
+      "EPSG:10306"
+    ],
+    "licenseUrl": "https://www.lvmgeo.lv/en/data",
+    "startDate": "2013",
+    "tiles": [
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?width=256&height=256&bbox={bbox-epsg-3857}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs=EPSG:3857&layers=ZemeLKS"
+    ],
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?width={width}&height={height}&bbox={bbox}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs={proj}&layers=ZemeLKS"
   },
   "LV_TOPO50_LGIA": {
     "attributionHtml": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "attributionText": "LĢIA (Latvian Geospatial Information Agency) provided these open data (CC0). WMS service is provided by LVM (Latvian State Forestry).",
     "availableProjections": [
+      "CRS:84",
       "EPSG:3059",
       "EPSG:3857",
-      "EPSG:4326"
+      "EPSG:10306"
     ],
     "licenseUrl": "https://www.lgia.gov.lv/en/topographic-map-scale-150-000-2nd-edition",
     "tiles": [
-      "https://lvmgeoserver.lvm.lv/geoserver/ows?width=256&height=256&bbox={bbox-epsg-3857}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs=EPSG:3857&layers=public:Topo50"
+      "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?width=256&height=256&bbox={bbox-epsg-3857}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs=EPSG:3857&layers=Topo50"
     ],
-    "urlTemplate": "https://lvmgeoserver.lvm.lv/geoserver/ows?width={width}&height={height}&bbox={bbox}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs={proj}&layers=public:Topo50"
+    "urlTemplate": "https://geoserver.lvmgeo.lv/wms62531a9bfcfa4015856924e94076a178?width={width}&height={height}&bbox={bbox}&format=image/vnd.jpeg-png8&request=GetMap&service=WMS&styles=&transparent=true&version=1.3.0&crs={proj}&layers=Topo50"
   },
   "Maaamet-Estonia_Cadastre": {
     "attributionHtml": "Maa-ameti katastrikaart ortofoto alusel",
@@ -10612,9 +10694,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/antrim/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/antrim/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/antrim/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/antrim/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_armagh": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10624,9 +10706,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/armagh/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/armagh/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/armagh/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/armagh/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_carlow": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10636,9 +10718,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/carlow/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/carlow/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/carlow/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/carlow/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_cavan": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10648,9 +10730,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/cavan/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/cavan/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/cavan/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/cavan/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_clare": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10660,9 +10742,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/clare/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/clare/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/clare/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/clare/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_cork": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10672,9 +10754,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/cork/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/cork/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/cork/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/cork/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_derry": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10684,9 +10766,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/londonderry/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/londonderry/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/londonderry/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/londonderry/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_donegal": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10696,9 +10778,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/donegal/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/donegal/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/donegal/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/donegal/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_down": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10708,9 +10790,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/down/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/down/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/down/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/down/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_dublin": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10720,9 +10802,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/dublin/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/dublin/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/dublin/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/dublin/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_fermanagh": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10732,9 +10814,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/fermanagh/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/fermanagh/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/fermanagh/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/fermanagh/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_galway": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10744,9 +10826,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/galway/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/galway/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/galway/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/galway/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_kerry": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10756,9 +10838,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kerry/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kerry/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kerry/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kerry/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_kildare": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10768,9 +10850,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kildare/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kildare/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kildare/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kildare/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_kilkenny": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10780,9 +10862,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kilkenny/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kilkenny/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kilkenny/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kilkenny/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_laois": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10792,9 +10874,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/queens/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/queens/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/queens/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/queens/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_leitrim": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10804,9 +10886,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/leitrim/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/leitrim/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/leitrim/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/leitrim/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_limerick": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10816,9 +10898,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/limerick/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/limerick/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/limerick/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/limerick/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_longford": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10828,9 +10910,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/longford/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/longford/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/longford/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/longford/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_louth": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10840,9 +10922,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/louth/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/louth/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/louth/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/louth/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_mayo": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10852,9 +10934,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/mayo/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/mayo/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/mayo/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/mayo/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_meath": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10864,9 +10946,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/meath/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/meath/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/meath/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/meath/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_monaghan": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10876,9 +10958,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/monaghan/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/monaghan/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/monaghan/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/monaghan/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_offaly": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10888,9 +10970,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kings/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kings/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kings/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kings/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_roscommon": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10900,9 +10982,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/roscommon/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/roscommon/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/roscommon/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/roscommon/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_sligo": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10912,9 +10994,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/sligo/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/sligo/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/sligo/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/sligo/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_tipperary": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10924,9 +11006,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/tipperary/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/tipperary/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/tipperary/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/tipperary/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_tyrone": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10936,9 +11018,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/tyrone/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/tyrone/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/tyrone/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/tyrone/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_waterford": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10948,9 +11030,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/waterford/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/waterford/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/waterford/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/waterford/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_westmeath": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10960,9 +11042,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/westmeath/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/westmeath/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/westmeath/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/westmeath/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_wexford": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10972,9 +11054,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/wexford/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/wexford/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/wexford/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/wexford/{zoom}/{x}/{y}.png"
   },
   "os1ed_6inch_wicklow": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10984,9 +11066,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1840",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/wicklow/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/wicklow/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/wicklow/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/wicklow/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_antrim": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -10996,9 +11078,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/antrim_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/antrim_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/antrim_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/antrim_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_armagh": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11008,9 +11090,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/armagh_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/armagh_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/armagh_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/armagh_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_carlow": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11020,9 +11102,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/carlow_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/carlow_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/carlow_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/carlow_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_cavan": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11032,9 +11114,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/cavan_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/cavan_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/cavan_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/cavan_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_clare": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11044,9 +11126,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/clare_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/clare_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/clare_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/clare_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_cork": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11056,9 +11138,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/cork_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/cork_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/cork_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/cork_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_derry": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11068,9 +11150,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/londonderry_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/londonderry_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/londonderry_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/londonderry_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_donegal": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11080,9 +11162,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/donegal_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/donegal_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/donegal_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/donegal_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_down": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11092,9 +11174,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/down_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/down_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/down_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/down_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_dublin": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11104,9 +11186,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/dublin_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/dublin_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/dublin_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/dublin_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_fermanagh": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11116,9 +11198,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/fermanagh_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/fermanagh_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/fermanagh_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/fermanagh_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_galway": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11128,9 +11210,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/galway_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/galway_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/galway_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/galway_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_kerry": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11140,9 +11222,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kerry_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kerry_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kerry_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kerry_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_kildare": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11152,9 +11234,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kildare_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kildare_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kildare_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kildare_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_kilkenny": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11164,9 +11246,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kilkenny_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kilkenny_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kilkenny_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kilkenny_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_laois": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11176,9 +11258,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/queens_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/queens_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/queens_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/queens_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_leitrim": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11188,9 +11270,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/leitrim_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/leitrim_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/leitrim_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/leitrim_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_limerick": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11200,9 +11282,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/limerick_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/limerick_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/limerick_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/limerick_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_longford": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11212,9 +11294,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/longford_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/longford_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/longford_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/longford_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_louth": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11224,9 +11306,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/louth_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/louth_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/louth_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/louth_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_mayo": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11236,9 +11318,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/mayo_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/mayo_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/mayo_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/mayo_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_meath": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11248,9 +11330,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/meath_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/meath_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/meath_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/meath_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_monaghan": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11260,9 +11342,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/monaghan_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/monaghan_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/monaghan_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/monaghan_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_offaly": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11272,9 +11354,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/kings_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/kings_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/kings_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/kings_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_roscommon": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11284,9 +11366,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/roscommon_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/roscommon_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/roscommon_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/roscommon_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_sligo": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11296,9 +11378,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/sligo_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/sligo_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/sligo_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/sligo_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_tipperary": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11308,9 +11390,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/tipperary_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/tipperary_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/tipperary_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/tipperary_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_tyrone": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11320,9 +11402,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/tyrone_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/tyrone_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/tyrone_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/tyrone_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_waterford": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11332,9 +11414,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/waterford_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/waterford_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/waterford_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/waterford_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_westmeath": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11344,9 +11426,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/westmeath_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/westmeath_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/westmeath_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/westmeath_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_wexford": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11356,9 +11438,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/wexford_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/wexford_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/wexford_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/wexford_2nd/{zoom}/{x}/{y}.png"
   },
   "os2ed_6inch_wicklow": {
     "attributionHtml": "<a href=\"https://maps.nls.uk/\" target=\"_blank\" rel=\"noopener\">National Library of Scotland Historic Maps</a>",
@@ -11368,9 +11450,9 @@
     "licenseUrl": "https://maps.nls.uk/copyright.html",
     "startDate": "1888",
     "tiles": [
-      "https://geo.nls.uk/maps/os/sixinchireland/wicklow_2nd/{z}/{x}/{y}.png"
+      "https://mapseries-tilesets.s3.amazonaws.com/os/wicklow_2nd/{z}/{x}/{y}.png"
     ],
-    "urlTemplate": "https://geo.nls.uk/maps/os/sixinchireland/wicklow_2nd/{zoom}/{x}/{y}.png"
+    "urlTemplate": "https://mapseries-tilesets.s3.amazonaws.com/os/wicklow_2nd/{zoom}/{x}/{y}.png"
   },
   "OS7": {
     "endDate": "1960",
