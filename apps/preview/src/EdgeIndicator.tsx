@@ -50,6 +50,8 @@ export function EdgeIndicator({
 
   useEffect(() => {
     if (!map || !area) {
+      // Syncs with the external map: runs must reset when the hover target goes away.
+      // oxlint-disable-next-line react/set-state-in-effect
       setRuns([])
       return
     }

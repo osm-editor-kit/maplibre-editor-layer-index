@@ -310,6 +310,8 @@ export function useDemoSearch(search: MapSearch, commit: (next: MapSearch) => vo
   // Read from a ref (not the render snapshot) so same-tick changes compose
   // instead of clobbering each other.
   const ref = useRef(search)
+  // Intentional render-time write: keeps the ref current for same-tick `set` calls.
+  // oxlint-disable-next-line react/refs
   ref.current = search
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
   const set = (patch: Partial<MapSearch>) => {
