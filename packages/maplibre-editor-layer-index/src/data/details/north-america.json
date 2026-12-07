@@ -4375,9 +4375,9 @@
     "urlTemplate": "https://lcaudgis.co.lucas.oh.us/gisaudimage/services/Orthos/Orthos2023/ImageServer/WMSServer?LAYERS=0&STYLES=&CRS={proj}&BBOX={bbox}&FORMAT=image/jpeg&WIDTH={width}&HEIGHT={height}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
   "Maine_2021": {
-    "attributionHtml": "<a href=\"https://www.maine.gov/geolib/programs/ortho/index.html\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://www.maine.gov/geolib/programs/ortho/index.html",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "EPSG:3857",
       "EPSG:4326",
@@ -4385,17 +4385,17 @@
     ],
     "endDate": "2021",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoRegional2021/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Regional/orthoRegional2021/ImageServer/info/iteminfo",
     "startDate": "2021",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoRegional2021/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=0&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Regional/orthoRegional2021/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=0&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoRegional2021/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=0&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Regional/orthoRegional2021/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=0&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Rangeley_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4404,17 +4404,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalRangeley2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalRangeley2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalRangeley2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalRangeley2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalRangeley2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalRangeley2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalRangeley2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalRangeley2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalRangeley2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalRangeley2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Sanford_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4423,17 +4423,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalSanford2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSanford2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalSanford2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSanford2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSanford2022/ImageServer/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSanford2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalSanford2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSanford2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSanford2022/ImageServer/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSanford2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Skowhegan_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4442,17 +4442,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalSkowhegan2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSkowhegan2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalSkowhegan2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSkowhegan2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSkowhegan2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSkowhegan2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalSkowhegan2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSkowhegan2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSkowhegan2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSkowhegan2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_SouthPortland_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4461,17 +4461,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalSouthPortland2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSouthPortland2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalSouthPortland2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSouthPortland2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSouthPortland2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSouthPortland2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalSouthPortland2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSouthPortland2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalSouthPortland2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalSouthPortland2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Wells_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4480,17 +4480,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalWells2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWells2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWells2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWells2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWells2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWells2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWells2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWells2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWells2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWells2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Weston_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4499,17 +4499,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalWeston2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWeston2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWeston2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWeston2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWeston2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWeston2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWeston2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWeston2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWeston2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWeston2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Wilton_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4518,17 +4518,17 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalWilton2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWilton2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWilton2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWilton2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWilton2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWilton2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWilton2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWilton2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWilton2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWilton2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Maine_Windham_2022": {
-    "attributionHtml": "<a href=\"https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
+    "attributionHtml": "<a href=\"https://mainegeolibrary-maine.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Maine Orthoimagery Program</a>",
     "attributionText": "Maine Orthoimagery Program",
-    "attributionUrl": "https://storymaps.arcgis.com/stories/e9ed89b235dd41b6add0ee32b6e722e7",
+    "attributionUrl": "https://mainegeolibrary-maine.hub.arcgis.com/",
     "availableProjections": [
       "CRS:84",
       "EPSG:3857",
@@ -4537,12 +4537,12 @@
     ],
     "endDate": "2022",
     "icon": "https://www.maine.gov/geolib/images/GeoPortal_GlobewBlue.jpg",
-    "licenseUrl": "https://gis.maine.gov/arcgis/rest/services/imageryBaseMapsEarthCover/orthoMunicipalWindham2022/ImageServer/info/iteminfo",
+    "licenseUrl": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWindham2022/ImageServer/info/iteminfo",
     "startDate": "2022",
     "tiles": [
-      "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWindham2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWindham2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+      "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWindham2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWindham2022&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://gis.maine.gov/arcgis/services/imageryBaseMapsEarthCover/orthoMunicipalWindham2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWindham2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+    "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWindham2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWindham2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Manatee_Ortho_2021": {
     "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",

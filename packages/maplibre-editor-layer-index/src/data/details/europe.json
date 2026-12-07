@@ -3161,9 +3161,9 @@
     ],
     "endDate": "2017",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-surface-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-surface-sitg",
       "label": "2017",
-      "name": "Canton de Génève, MNA RELIEF OMBRE SURFACE (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE SURFACE (SITG)",
       "order": 0
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3184,9 +3184,9 @@
     ],
     "endDate": "2019",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-surface-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-surface-sitg",
       "label": "2019",
-      "name": "Canton de Génève, MNA RELIEF OMBRE SURFACE (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE SURFACE (SITG)",
       "order": 1
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3207,9 +3207,9 @@
     ],
     "endDate": "2023",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-surface-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-surface-sitg",
       "label": "2023",
-      "name": "Canton de Génève, MNA RELIEF OMBRE SURFACE (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE SURFACE (SITG)",
       "order": 2
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3230,9 +3230,9 @@
     ],
     "endDate": "2014",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-terrain-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-terrain-sitg",
       "label": "2014",
-      "name": "Canton de Génève, MNA RELIEF OMBRE TERRAIN (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE TERRAIN (SITG)",
       "order": 0
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3253,9 +3253,9 @@
     ],
     "endDate": "2017",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-terrain-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-terrain-sitg",
       "label": "2017",
-      "name": "Canton de Génève, MNA RELIEF OMBRE TERRAIN (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE TERRAIN (SITG)",
       "order": 1
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3276,9 +3276,9 @@
     ],
     "endDate": "2019",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-terrain-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-terrain-sitg",
       "label": "2019",
-      "name": "Canton de Génève, MNA RELIEF OMBRE TERRAIN (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE TERRAIN (SITG)",
       "order": 2
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3299,9 +3299,9 @@
     ],
     "endDate": "2023",
     "group": {
-      "id": "canton-de-génève-mna-relief-ombre-terrain-sitg",
+      "id": "canton-de-genève-mna-relief-ombre-terrain-sitg",
       "label": "2023",
-      "name": "Canton de Génève, MNA RELIEF OMBRE TERRAIN (SITG)",
+      "name": "Canton de Genève, MNA RELIEF OMBRE TERRAIN (SITG)",
       "order": 3
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3316,9 +3316,9 @@
     "attributionText": "Système d'information du territoire à Genève (SITG)",
     "endDate": "2016",
     "group": {
-      "id": "canton-de-génève-orthophoto-5cm-sitg",
+      "id": "canton-de-genève-orthophoto-5cm-sitg",
       "label": "2016",
-      "name": "Canton de Génève, Orthophoto (5cm) (SITG)",
+      "name": "Canton de Genève, Orthophoto (5cm) (SITG)",
       "order": 0
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3334,9 +3334,9 @@
     "attributionUrl": "https://sitg.ge.ch/donnees/image-aerienne-ortho-2018-07",
     "endDate": "2018",
     "group": {
-      "id": "canton-de-génève-orthophoto-20cm-sitg",
+      "id": "canton-de-genève-orthophoto-20cm-sitg",
       "label": "2018",
-      "name": "Canton de Génève, Orthophoto (20cm) (SITG)",
+      "name": "Canton de Genève, Orthophoto (20cm) (SITG)",
       "order": 0
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3352,9 +3352,9 @@
     "attributionUrl": "https://sitg.ge.ch/donnees/image-aerienne-ortho-2019-05",
     "endDate": "2019",
     "group": {
-      "id": "canton-de-génève-orthophoto-5cm-sitg",
+      "id": "canton-de-genève-orthophoto-5cm-sitg",
       "label": "2019",
-      "name": "Canton de Génève, Orthophoto (5cm) (SITG)",
+      "name": "Canton de Genève, Orthophoto (5cm) (SITG)",
       "order": 1
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3370,9 +3370,9 @@
     "attributionUrl": "https://sitg.ge.ch/donnees/image-aerienne-ortho-2020-03",
     "endDate": "2020",
     "group": {
-      "id": "canton-de-génève-orthophoto-10cm-sitg",
+      "id": "canton-de-genève-orthophoto-10cm-sitg",
       "label": "2020",
-      "name": "Canton de Génève, Orthophoto (10cm) (SITG)",
+      "name": "Canton de Genève, Orthophoto (10cm) (SITG)",
       "order": 0
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3388,9 +3388,9 @@
     "attributionUrl": "https://sitg.ge.ch/donnees/image-aerienne-ortho-2021-08",
     "endDate": "2021",
     "group": {
-      "id": "canton-de-génève-orthophoto-20cm-sitg",
+      "id": "canton-de-genève-orthophoto-20cm-sitg",
       "label": "2021",
-      "name": "Canton de Génève, Orthophoto (20cm) (SITG)",
+      "name": "Canton de Genève, Orthophoto (20cm) (SITG)",
       "order": 1
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
@@ -3406,9 +3406,9 @@
     "attributionUrl": "https://sitg.ge.ch/donnees/image-aerienne-ortho-2023-06",
     "endDate": "2023",
     "group": {
-      "id": "canton-de-génève-orthophoto-10cm-sitg",
+      "id": "canton-de-genève-orthophoto-10cm-sitg",
       "label": "2023",
-      "name": "Canton de Génève, Orthophoto (10cm) (SITG)",
+      "name": "Canton de Genève, Orthophoto (10cm) (SITG)",
       "order": 1
     },
     "licenseUrl": "https://sitg.ge.ch/ressources/conditions-utilisation-donnees",
