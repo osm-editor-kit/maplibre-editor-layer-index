@@ -18,22 +18,5 @@ jobs:
       - name: Install
         run: bun install --frozen-lockfile
 
-      - name: Lint
-        run: bun run lint-check
-
-      - name: Build package
-        run: bun run build
-
-      - name: Typecheck
-        run: |
-          bun run --filter @osm-editor-kit/maplibre-editor-layer-index type-check
-          bun run --filter preview type-check
-
-      - name: Size budget
-        run: bun run --filter @osm-editor-kit/maplibre-editor-layer-index check-size
-
-      - name: Test
-        run: bun run test-run
-
-      - name: Check exports (attw)
-        run: bun run check-exports
+      - name: Check (build, types, lint, format, tests, size budget, exports)
+        run: bun run check-ci

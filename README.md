@@ -27,7 +27,8 @@ bun run eli:build      # fetch + validate + transform ELI → packages/maplibre-
 bun run build          # build the package (tsup, ESM + d.ts)
 bun run test-run       # vitest
 bun run check-exports  # attw; ignores three CJS/resolution rules that don't apply to an ESM-only package
-bun run check          # what CI runs: lint, format, build, types, size budget, tests and exports
+bun run check          # build, types, lint and format with fixes, tests, size budget, exports
+bun run check-ci       # the same read-only, what CI runs
 bun run dev            # preview app
 ```
 

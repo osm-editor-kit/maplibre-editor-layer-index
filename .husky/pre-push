@@ -1,5 +1,12 @@
 #!/usr/bin/env sh
 set -e
 
-bun run check
+. "$(dirname -- "$0")/ensure-bun.sh"
+
+# In a git worktree, git sets GIT_DIR for hooks, and changesets then finds no changesets.
+unset GIT_DIR
+
+bun run check-pre-push
 bunx changeset status --since=origin/main
+
+# Use `git push --no-verify` to skip (sparingly).

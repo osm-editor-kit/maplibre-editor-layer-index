@@ -64,6 +64,8 @@ export function useEditorLayerIndex(
   const generation = useRef(0)
 
   useEffect(() => {
+    // The effect follows the map's moves, an external system; loading starts with each run.
+    // oxlint-disable-next-line react/set-state-in-effect
     setStatus('loading')
 
     const hydrate = (locators: EliLocatorLayer[]) => {
