@@ -8766,7 +8766,7 @@
       "name": "Snohomish County Orthoimagery",
       "order": 0
     },
-    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Seal_of_Snohomish_County%2C_Washington.svg/320px-Seal_of_Snohomish_County%2C_Washington.svg.png",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Seal_of_Snohomish_County%2C_Washington.svg/120px-Seal_of_Snohomish_County%2C_Washington.svg.png",
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/wa/Snohomish.pdf",
     "startDate": "2020-04-13",
     "tiles": [
@@ -8789,7 +8789,7 @@
       "name": "Snohomish County Orthoimagery",
       "order": 1
     },
-    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Seal_of_Snohomish_County%2C_Washington.svg/320px-Seal_of_Snohomish_County%2C_Washington.svg.png",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Seal_of_Snohomish_County%2C_Washington.svg/120px-Seal_of_Snohomish_County%2C_Washington.svg.png",
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/wa/Snohomish.pdf",
     "startDate": "2022",
     "tiles": [
@@ -8812,7 +8812,7 @@
       "name": "Snohomish County Orthoimagery",
       "order": 2
     },
-    "icon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Seal_of_Snohomish_County%2C_Washington.svg/320px-Seal_of_Snohomish_County%2C_Washington.svg.png",
+    "icon": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Seal_of_Snohomish_County%2C_Washington.svg/120px-Seal_of_Snohomish_County%2C_Washington.svg.png",
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/wa/Snohomish.pdf",
     "startDate": "2024",
     "tiles": [

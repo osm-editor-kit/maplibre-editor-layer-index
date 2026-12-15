@@ -1,5 +1,26 @@
 # @osm-editor-kit/maplibre-editor-layer-index
 
+## 1.0.7
+
+### Patch Changes
+
+- Update Editor Layer Index data ([`361d196`](https://github.com/osmlab/editor-layer-index/commit/361d196f5f6cd52d33110c2683a109516d90c42b) → [`42e9a9b`](https://github.com/osmlab/editor-layer-index/commit/42e9a9b6f9f82184da2b4199f1cb489402fddc8d), [compare](https://github.com/osmlab/editor-layer-index/compare/361d196f5f6cd52d33110c2683a109516d90c42b...42e9a9b6f9f82184da2b4199f1cb489402fddc8d)).
+
+  Upstream commits:
+  - [`d3e9914`](https://github.com/osmlab/editor-layer-index/commit/d3e9914e6fbcc8a308c4c74c69beb1ca64b788f1) Correct icon URL for Snohomish County imagery ([#3131](https://github.com/osmlab/editor-layer-index/pull/3131))
+  - [`e53ac2d`](https://github.com/osmlab/editor-layer-index/commit/e53ac2d0b6ad7c728fb9d80c1524f7c6c1926a2b) Update geometry of DOGAMI lidar
+  - [`282738a`](https://github.com/osmlab/editor-layer-index/commit/282738ab87ffd4ecbe4729a602ff6155ffa45e57) Update geometry of Ontario mosaic 2023-27
+  - [`42e9a9b`](https://github.com/osmlab/editor-layer-index/commit/42e9a9b6f9f82184da2b4199f1cb489402fddc8d) Update geometry of Ontario 2018-22
+
+  ### Updated (7)
+  - **Ontario Orthophotography Mosaic 2018-2022 (CIR)** (`Ontario_Mosaic_2018-2022_CIR`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/ca/on/Ontario_Mosaic_2018-2022_CIR.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/ca/on/Ontario_Mosaic_2018-2022_CIR.geojson)
+  - **Ontario Orthophotography Mosaic 2018-2022 (RGB)** (`Ontario_Mosaic_2018-2022_RGB`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/ca/on/Ontario_Mosaic_2018-2022_RGB.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/ca/on/Ontario_Mosaic_2018-2022_RGB.geojson)
+  - **Ontario Orthophotography Mosaic 2023-2027 (RGB)** (`Ontario_Mosaic_2023-2027_RGB`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/ca/on/Ontario_Mosaic_2023-2027_RGB.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/ca/on/Ontario_Mosaic_2023-2027_RGB.geojson)
+  - **Oregon DOGAMI Lidar** (`DOGAMI-Lidar`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/or/DOGAMI-Lidar.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/or/DOGAMI-Lidar.geojson)
+  - **Snohomish County Orthoimagery (2020)** (`Snohomish_WA_2020`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/wa/Snohomish_WA_2020.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/wa/Snohomish_WA_2020.geojson)
+  - **Snohomish County Orthoimagery (2022)** (`Snohomish_WA_2022`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/wa/Snohomish_WA_2022.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/wa/Snohomish_WA_2022.geojson)
+  - **Snohomish County Orthoimagery (2024)** (`Snohomish_WA_2024`) — [source](https://github.com/osmlab/editor-layer-index/blob/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/wa/Snohomish_WA_2024.geojson) · [history](https://github.com/osmlab/editor-layer-index/commits/42e9a9b6f9f82184da2b4199f1cb489402fddc8d/sources/north-america/us/wa/Snohomish_WA_2024.geojson)
+
 ## 1.0.6
 
 ### Patch Changes

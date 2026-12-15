@@ -10,8 +10,8 @@
     "published": 1762,
     "upstream": 1780
   },
-  "generatedAt": "2026-12-07T19:06:16.816Z",
+  "generatedAt": "2026-12-15T01:26:06.037Z",
   "source": "https://osmlab.github.io/editor-layer-index/imagery.geojson",
-  "sourceCommit": "361d196f5f6cd52d33110c2683a109516d90c42b",
-  "sourceVersion": "W/\"6b1307f1-674d94\""
+  "sourceCommit": "42e9a9b6f9f82184da2b4199f1cb489402fddc8d",
+  "sourceVersion": "W/\"6b1f7206-68534b\""
 }

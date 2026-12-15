@@ -7701,10 +7701,10 @@
     {
       "bboxes": [
         [
-          -124.61955,
-          41.77948,
-          -116.45477,
-          47.38683
+          -124.71513,
+          41.9977,
+          -116.48042,
+          46.50351
         ]
       ],
       "best": false,
@@ -7715,7 +7715,7 @@
       "countryCodes": [
         "US"
       ],
-      "geometryId": "65c71369611242d8",
+      "geometryId": "c7d61f89ddf0aa2c",
       "id": "DOGAMI-Lidar",
       "maxzoom": 21,
       "minzoom": 6,
@@ -29125,10 +29125,10 @@
     {
       "bboxes": [
         [
-          -90.32898,
-          41.57546,
-          -74.19289,
-          50.57429
+          -95.16802,
+          41.58701,
+          -74.28716,
+          50.2542
         ]
       ],
       "best": false,
@@ -29137,10 +29137,9 @@
         "north-america"
       ],
       "countryCodes": [
-        "CA",
-        "US"
+        "CA"
       ],
-      "geometryId": "27efafddf6109a27",
+      "geometryId": "6f23be0acba2f5ac",
       "id": "Ontario_Mosaic_2018-2022_CIR",
       "maxzoom": 20,
       "name": "Ontario Orthophotography Mosaic 2018-2022 (CIR)",
@@ -29152,10 +29151,10 @@
     {
       "bboxes": [
         [
-          -90.32898,
-          41.57546,
-          -74.19289,
-          50.57429
+          -95.16802,
+          41.58701,
+          -74.28716,
+          50.2542
         ]
       ],
       "best": false,
@@ -29164,10 +29163,9 @@
         "north-america"
       ],
       "countryCodes": [
-        "CA",
-        "US"
+        "CA"
       ],
-      "geometryId": "27efafddf6109a27",
+      "geometryId": "6f23be0acba2f5ac",
       "id": "Ontario_Mosaic_2018-2022_RGB",
       "maxzoom": 20,
       "name": "Ontario Orthophotography Mosaic 2018-2022 (RGB)",
@@ -29179,10 +29177,10 @@
     {
       "bboxes": [
         [
-          -83.30731,
-          41.57546,
-          -74.19289,
-          46.58335
+          -83.23685,
+          41.58701,
+          -74.28716,
+          46.31039
         ]
       ],
       "best": false,
@@ -29194,7 +29192,7 @@
         "CA",
         "US"
       ],
-      "geometryId": "fe7adb60a0148970",
+      "geometryId": "c85274dfe420b1a7",
       "id": "Ontario_Mosaic_2023-2027_RGB",
       "maxzoom": 20,
       "name": "Ontario Orthophotography Mosaic 2023-2027 (RGB)",
