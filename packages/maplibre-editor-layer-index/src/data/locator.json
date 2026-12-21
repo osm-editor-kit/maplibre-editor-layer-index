@@ -1067,7 +1067,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -1078,6 +1078,58 @@
       "id": "Baker_Ortho_2020",
       "maxzoom": 22,
       "name": "Baker County Orthoimagery (2020)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.47073,
+          30.12444,
+          -82.03766,
+          30.59281
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "ab60eec41e6303ec",
+      "id": "Baker_Ortho_2023",
+      "maxzoom": 22,
+      "name": "Baker County Orthoimagery (2023)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.47073,
+          30.12444,
+          -82.03766,
+          30.59281
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "ab60eec41e6303ec",
+      "id": "Baker_Ortho_2026",
+      "maxzoom": 22,
+      "name": "Baker County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -1408,7 +1460,7 @@
         ]
       ],
       "best": false,
-      "category": "other",
+      "category": "map",
       "continents": [
         "europe"
       ],
@@ -1503,6 +1555,33 @@
     {
       "bboxes": [
         [
+          -121.40953,
+          43.98548,
+          -121.18242,
+          44.15683
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "2a589a90d1e4be23",
+      "id": "Bend-2026",
+      "maxzoom": 20,
+      "minzoom": 11,
+      "name": "City of Bend Orthoimagery (2026)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
           -122.33114,
           37.83396,
           -122.20122,
@@ -1519,7 +1598,7 @@
       ],
       "geometryId": "b7befa335fc39164",
       "id": "Berkeley_CA_Latest",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Berkeley Orthoimagery (Latest)",
       "overlay": false,
       "requiresKeys": [],
@@ -2806,32 +2885,6 @@
         "US"
       ],
       "geometryId": "2a1880092de9a672",
-      "id": "Broward_Ortho_2021",
-      "maxzoom": 19,
-      "name": "Broward County Orthoimagery (2021)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "wms"
-    },
-    {
-      "bboxes": [
-        [
-          -80.4589,
-          25.95681,
-          -80.07117,
-          26.36379
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "2a1880092de9a672",
       "id": "Broward_Ortho_2022",
       "maxzoom": 19,
       "name": "Broward County Orthoimagery (2022)",
@@ -3113,7 +3166,7 @@
       ],
       "geometryId": "410f82c37837bae6",
       "id": "Burbank_CA_2021",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Burbank Orthoimagery (2021)",
       "overlay": false,
       "requiresKeys": [],
@@ -3139,7 +3192,7 @@
       ],
       "geometryId": "410f82c37837bae6",
       "id": "Burbank_CA_2024",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Burbank Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -3401,7 +3454,7 @@
       ],
       "geometryId": "b0b4884d3675ceff",
       "id": "Calaveras_CA_2022",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Calaveras County Orthoimagery (2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -3427,7 +3480,7 @@
       ],
       "geometryId": "b0b4884d3675ceff",
       "id": "Calaveras_CA_2024",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Calaveras County Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -3859,24 +3912,24 @@
     {
       "bboxes": [
         [
-          -82.78572,
-          28.65186,
-          -82.15979,
-          29.06487
+          -82.38734,
+          26.78191,
+          -82.01894,
+          27.04355
         ]
       ],
       "best": false,
-      "category": "historicphoto",
+      "category": "photo",
       "continents": [
         "north-america"
       ],
       "countryCodes": [
         "US"
       ],
-      "geometryId": "5cf38479653a57ff",
-      "id": "Citrus_Ortho_2020",
+      "geometryId": "a69fc54c2862df56",
+      "id": "Charlotte_Ortho_2026",
       "maxzoom": 22,
-      "name": "Citrus County Orthoimagery (2020)",
+      "name": "Charlotte County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -3901,12 +3954,40 @@
       ],
       "geometryId": "5cf38479653a57ff",
       "id": "Citrus_Ortho_2023",
-      "maxzoom": 22,
+      "maxzoom": 20,
+      "minzoom": 15,
       "name": "Citrus County Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
       "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.78572,
+          28.65186,
+          -82.15979,
+          29.06487
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "5cf38479653a57ff",
+      "id": "Citrus_Ortho_2026",
+      "maxzoom": 20,
+      "minzoom": 15,
+      "name": "Citrus County Orthoimagery (2026)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
     },
     {
       "bboxes": [
@@ -7911,7 +7992,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -7922,6 +8003,84 @@
       "id": "Duval_Ortho_2023",
       "maxzoom": 22,
       "name": "JaxGIS Duval Orthoimagery (2023)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.04942,
+          30.10397,
+          -81.38079,
+          30.58593
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "dafe4e85697ba628",
+      "id": "Duval_Ortho_2024",
+      "maxzoom": 22,
+      "name": "JaxGIS Duval Orthoimagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.04942,
+          30.10397,
+          -81.38079,
+          30.58593
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "dafe4e85697ba628",
+      "id": "Duval_Ortho_2025",
+      "maxzoom": 22,
+      "name": "JaxGIS Duval Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.04942,
+          30.10397,
+          -81.38079,
+          30.58593
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "dafe4e85697ba628",
+      "id": "Duval_Ortho_2026",
+      "maxzoom": 22,
+      "name": "JaxGIS Duval Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -9017,58 +9176,6 @@
     {
       "bboxes": [
         [
-          -87.6506,
-          30.27143,
-          -86.91777,
-          31.00822
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "899c46131b17741f",
-      "id": "Escambia_Ortho_2019",
-      "maxzoom": 20,
-      "name": "Escambia County Orthoimagery (2019)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "tms"
-    },
-    {
-      "bboxes": [
-        [
-          -87.6506,
-          30.27143,
-          -86.91777,
-          31.00822
-        ]
-      ],
-      "best": false,
-      "category": "photo",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "899c46131b17741f",
-      "id": "Escambia_Ortho_2022",
-      "maxzoom": 20,
-      "name": "Escambia County Orthoimagery (2022)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "tms"
-    },
-    {
-      "bboxes": [
-        [
           -180,
           -90,
           180,
@@ -9387,8 +9494,8 @@
           65.27489
         ]
       ],
-      "best": true,
-      "category": "photo",
+      "best": false,
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -9400,6 +9507,33 @@
       "maxzoom": 21,
       "minzoom": 5,
       "name": "FNSB Aerial Imagery (2023)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -148.70299,
+          64.24293,
+          -145.41612,
+          65.27489
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "0710475b88bc922d",
+      "id": "FNSB_Aerial_2026",
+      "maxzoom": 21,
+      "minzoom": 5,
+      "name": "FNSB Aerial Imagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -12570,7 +12704,7 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-addres_points_WMS",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Geoportal 2: Punkty adresowe",
       "overlay": true,
       "requiresKeys": [],
@@ -12690,9 +12824,9 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-BDOT500_WMS",
-      "maxzoom": 24,
+      "maxzoom": 21,
       "name": "Geoportal 2: BDOT500",
-      "overlay": false,
+      "overlay": true,
       "requiresKeys": [],
       "tileSize": 256,
       "type": "wms"
@@ -12810,7 +12944,7 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-buildings_WMS",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Geoportal 2: Ewidencja budynków WMS",
       "overlay": true,
       "requiresKeys": [],
@@ -12990,7 +13124,7 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-plot_boundaries_WMS",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Geoportal 2: Granice działek",
       "overlay": true,
       "requiresKeys": [],
@@ -13050,6 +13184,7 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-prng",
+      "maxzoom": 21,
       "name": "Geoportal 2: PRNG (geo names)",
       "overlay": true,
       "requiresKeys": [],
@@ -13139,7 +13274,7 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-squares-and-housing-estates_WMS",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Geoportal 2: Squares and housing estates",
       "overlay": true,
       "requiresKeys": [],
@@ -13199,7 +13334,7 @@
       ],
       "geometryId": "b6bb5bec6740da3b",
       "id": "Geoportal2-PL-Streets_WMS",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Geoportal 2 Nazwy ulic",
       "overlay": true,
       "requiresKeys": [],
@@ -15646,6 +15781,32 @@
     {
       "bboxes": [
         [
+          -82.77556,
+          27.56407,
+          -82.04994,
+          28.1851
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "f24a1aa3c2c1aba2",
+      "id": "Hillsborough_Ortho_2025",
+      "maxzoom": 19,
+      "name": "Hillsborough County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
           24.26674,
           59.8593,
           25.27954,
@@ -16000,7 +16161,7 @@
         ]
       ],
       "best": false,
-      "category": "other",
+      "category": "map",
       "continents": [
         "europe"
       ],
@@ -16019,10 +16180,36 @@
     {
       "bboxes": [
         [
-          0.61523,
-          38.05675,
-          4.93835,
-          40.7098
+          0.96161,
+          38.28395,
+          4.44988,
+          40.30362
+        ]
+      ],
+      "best": false,
+      "category": "map",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "DZ",
+        "ES"
+      ],
+      "geometryId": "1497f6e239007158",
+      "id": "IDEIB-mapa",
+      "name": "IDEIB - Mapa topogràfic base Illes Balears",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          1.04803,
+          38.49475,
+          4.42518,
+          40.11845
         ]
       ],
       "best": true,
@@ -16033,8 +16220,8 @@
       "countryCodes": [
         "ES"
       ],
-      "geometryId": "d1205f93286b4748",
-      "id": "IDEIB",
+      "geometryId": "f00388505cafd17c",
+      "id": "IDEIB-orto",
       "name": "IDEIB - Ortofoto més recent de les Illes Balears",
       "overlay": false,
       "requiresKeys": [],
@@ -16586,7 +16773,7 @@
       ],
       "geometryId": "156c0fce1bb6f5b5",
       "id": "Irvine_CA_2023",
-      "maxzoom": 22,
+      "maxzoom": 21,
       "name": "City of Irvine Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
@@ -16612,7 +16799,7 @@
       ],
       "geometryId": "156c0fce1bb6f5b5",
       "id": "Irvine_CA_2024",
-      "maxzoom": 22,
+      "maxzoom": 21,
       "name": "City of Irvine Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -16638,7 +16825,7 @@
       ],
       "geometryId": "156c0fce1bb6f5b5",
       "id": "Irvine_CA_2025",
-      "maxzoom": 22,
+      "maxzoom": 21,
       "name": "City of Irvine Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
@@ -16664,7 +16851,7 @@
       ],
       "geometryId": "156c0fce1bb6f5b5",
       "id": "Irvine_CA_2026",
-      "maxzoom": 22,
+      "maxzoom": 21,
       "name": "City of Irvine Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
@@ -18033,7 +18220,7 @@
           47.60592
         ]
       ],
-      "best": true,
+      "best": false,
       "category": "photo",
       "continents": [
         "europe"
@@ -18048,6 +18235,35 @@
       "maxzoom": 21,
       "minzoom": 7,
       "name": "Kanton Basel-Stadt 2023",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          7.54898,
+          47.5172,
+          7.69936,
+          47.60592
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "CH",
+        "DE",
+        "FR"
+      ],
+      "geometryId": "127c2ff74324130a",
+      "id": "KTBASELSTADT2026",
+      "maxzoom": 21,
+      "minzoom": 10,
+      "name": "Kanton Basel-Stadt 2026",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -18181,7 +18397,7 @@
       ],
       "geometryId": "0e829a0e0bf4c80a",
       "id": "LA_County_Basemap",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "LA County Basemap",
       "overlay": false,
       "requiresKeys": [],
@@ -18368,84 +18584,6 @@
         "US"
       ],
       "geometryId": "213e1b625e66cfd2",
-      "id": "Lee_Ortho_2021",
-      "maxzoom": 19,
-      "name": "Lee County Orthoimagery (2021)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "wms"
-    },
-    {
-      "bboxes": [
-        [
-          -82.27953,
-          26.31408,
-          -81.55909,
-          26.79578
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "213e1b625e66cfd2",
-      "id": "Lee_Ortho_2022_Q1",
-      "maxzoom": 19,
-      "name": "Lee County Orthoimagery (2022 Q1)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "wms"
-    },
-    {
-      "bboxes": [
-        [
-          -82.27953,
-          26.31408,
-          -81.55909,
-          26.79578
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "213e1b625e66cfd2",
-      "id": "Lee_Ortho_2022_Q4",
-      "maxzoom": 19,
-      "name": "Lee County Orthoimagery (2022 Q4)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "wms"
-    },
-    {
-      "bboxes": [
-        [
-          -82.27953,
-          26.31408,
-          -81.55909,
-          26.79578
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "213e1b625e66cfd2",
       "id": "Lee_Ortho_2023",
       "maxzoom": 19,
       "name": "Lee County Orthoimagery (2023)",
@@ -18464,7 +18602,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -18475,6 +18613,58 @@
       "id": "Lee_Ortho_2024",
       "maxzoom": 19,
       "name": "Lee County Orthoimagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.27953,
+          26.31408,
+          -81.55909,
+          26.79578
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "213e1b625e66cfd2",
+      "id": "Lee_Ortho_2025",
+      "maxzoom": 19,
+      "name": "Lee County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.27953,
+          26.31408,
+          -81.55909,
+          26.79578
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "213e1b625e66cfd2",
+      "id": "Lee_Ortho_2026",
+      "maxzoom": 19,
+      "name": "Lee County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -18542,7 +18732,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -18568,7 +18758,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -18579,6 +18769,84 @@
       "id": "Leon_Ortho_2024_RGB",
       "maxzoom": 19,
       "name": "Tallahassee - Leon County Orthoimagery (2024 RGB)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -84.71534,
+          30.27374,
+          -83.97803,
+          30.68583
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "d82095a452cc6ef1",
+      "id": "Leon_Ortho_2025_CIR",
+      "maxzoom": 19,
+      "name": "Tallahassee - Leon County Orthoimagery (2024 CIR)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -84.71534,
+          30.27374,
+          -83.97803,
+          30.68583
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "d82095a452cc6ef1",
+      "id": "Leon_Ortho_2025_RGB",
+      "maxzoom": 19,
+      "name": "Tallahassee - Leon County Orthoimagery (2025 RGB)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -84.71534,
+          30.27374,
+          -83.97803,
+          30.68583
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "d82095a452cc6ef1",
+      "id": "Leon_Ortho_2026_RGB",
+      "maxzoom": 19,
+      "name": "Tallahassee - Leon County Orthoimagery (2026 RGB)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -20970,58 +21238,6 @@
         "US"
       ],
       "geometryId": "2e7828a127dc5490",
-      "id": "Manatee_Ortho_2021",
-      "maxzoom": 19,
-      "name": "Manatee County Orthoimagery (2021)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "wms"
-    },
-    {
-      "bboxes": [
-        [
-          -82.75967,
-          27.19464,
-          -82.04976,
-          27.64869
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "2e7828a127dc5490",
-      "id": "Manatee_Ortho_2022",
-      "maxzoom": 19,
-      "name": "Manatee County Orthoimagery (2022)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "tms"
-    },
-    {
-      "bboxes": [
-        [
-          -82.75967,
-          27.19464,
-          -82.04976,
-          27.64869
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "2e7828a127dc5490",
       "id": "Manatee_Ortho_2023_CIR",
       "maxzoom": 19,
       "name": "Manatee County Orthoimagery Infrared (2023)",
@@ -21051,6 +21267,58 @@
       "id": "Manatee_Ortho_2023_RGB",
       "maxzoom": 19,
       "name": "Manatee County Orthoimagery (2023)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.75967,
+          27.19464,
+          -82.04976,
+          27.64869
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "2e7828a127dc5490",
+      "id": "Manatee_Ortho_2025_CIR",
+      "maxzoom": 19,
+      "name": "Manatee County Orthoimagery Infrared (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.75967,
+          27.19464,
+          -82.04976,
+          27.64869
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "2e7828a127dc5490",
+      "id": "Manatee_Ortho_2025_RGB",
+      "maxzoom": 19,
+      "name": "Manatee County Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -21128,8 +21396,34 @@
       ],
       "geometryId": "7c3c3722d34a3603",
       "id": "Manteca_CA_2024",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Manteca Orthoimagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -121.4155,
+          37.7417,
+          -121.10884,
+          37.87501
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "7c3c3722d34a3603",
+      "id": "Manteca_CA_2025",
+      "maxzoom": 21,
+      "name": "City of Manteca Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -21153,9 +21447,9 @@
         "US"
       ],
       "geometryId": "7c3c3722d34a3603",
-      "id": "Manteca_CA_2025",
-      "maxzoom": 23,
-      "name": "City of Manteca Orthoimagery (2025)",
+      "id": "Manteca_CA_2026",
+      "maxzoom": 21,
+      "name": "City of Manteca Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -21507,7 +21801,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -21527,10 +21821,10 @@
     {
       "bboxes": [
         [
-          -80.69613,
-          26.94457,
-          -80.06727,
-          27.27561
+          -82.55244,
+          28.95451,
+          -81.62712,
+          29.5327
         ]
       ],
       "best": false,
@@ -21541,15 +21835,42 @@
       "countryCodes": [
         "US"
       ],
-      "geometryId": "3052a0d820f24081",
-      "id": "Martin_Ortho_2021",
-      "maxzoom": 19,
-      "minzoom": 5,
-      "name": "Martin County Orthoimagery (2021)",
+      "geometryId": "562aec7b8a81b3f8",
+      "id": "Marion_Ortho_2024",
+      "maxzoom": 22,
+      "minzoom": 9,
+      "name": "Marion County Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
       "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.55244,
+          28.95451,
+          -81.62712,
+          29.5327
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "562aec7b8a81b3f8",
+      "id": "Marion_Ortho_2026",
+      "maxzoom": 20,
+      "minzoom": 9,
+      "name": "Marion County Orthoimagery (2026)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
     },
     {
       "bboxes": [
@@ -21615,7 +21936,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -21627,6 +21948,60 @@
       "maxzoom": 19,
       "minzoom": 5,
       "name": "Martin County Orthoimagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -80.69613,
+          26.94457,
+          -80.06727,
+          27.27561
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "3052a0d820f24081",
+      "id": "Martin_Ortho_2025",
+      "maxzoom": 19,
+      "minzoom": 5,
+      "name": "Martin County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -80.69613,
+          26.94457,
+          -80.06727,
+          27.27561
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "3052a0d820f24081",
+      "id": "Martin_Ortho_2026",
+      "maxzoom": 19,
+      "minzoom": 5,
+      "name": "Martin County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -22100,7 +22475,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -22127,6 +22502,33 @@
         ]
       ],
       "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "700dadb096551129",
+      "id": "MCGIS-County-Valleywide-Imagery-2024",
+      "maxzoom": 20,
+      "minzoom": 5,
+      "name": "Mesa County GIS Valleywide 2024",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -109.00665,
+          38.66365,
+          -107.88888,
+          39.37221
+        ]
+      ],
+      "best": false,
       "category": "photo",
       "continents": [
         "north-america"
@@ -22134,11 +22536,11 @@
       "countryCodes": [
         "US"
       ],
-      "geometryId": "5c17c2bf358a7e41",
-      "id": "MCGIS-County-Valleywide-Imagery-2024",
+      "geometryId": "367b03f542c606e3",
+      "id": "MCGIS-County-Valleywide-Imagery-2026",
       "maxzoom": 20,
       "minzoom": 5,
-      "name": "Mesa County GIS Valleywide 2024",
+      "name": "Mesa County GIS Valleywide 2026",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -22415,7 +22817,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -22426,6 +22828,32 @@
       "id": "MetroCOG_Ortho_2020",
       "maxzoom": 21,
       "name": "MetroCOG Orthoimagery (2020)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -73.37816,
+          41.11256,
+          -73.08013,
+          41.39557
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "3fcc338a8d200b77",
+      "id": "MetroCOG_Ortho_2024",
+      "maxzoom": 21,
+      "name": "MetroCOG Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -22769,8 +23197,8 @@
           61.46671
         ]
       ],
-      "best": true,
-      "category": "photo",
+      "best": false,
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -22782,6 +23210,33 @@
       "maxzoom": 21,
       "minzoom": 10,
       "name": "MOA Aerial Imagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -150.12818,
+          60.80645,
+          -148.93363,
+          61.45943
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "e7ab695a598ff281",
+      "id": "MOA_Aerial_2026",
+      "maxzoom": 21,
+      "minzoom": 10,
+      "name": "MOA Aerial Imagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -22806,7 +23261,7 @@
       ],
       "geometryId": "fa49cfdb1832928e",
       "id": "Modesto_CA_2023",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Modesto Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
@@ -22832,7 +23287,7 @@
       ],
       "geometryId": "fa49cfdb1832928e",
       "id": "Modesto_CA_2024",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Modesto Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -22858,7 +23313,7 @@
       ],
       "geometryId": "fa49cfdb1832928e",
       "id": "Modesto_CA_2025",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Modesto Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
@@ -22884,7 +23339,7 @@
       ],
       "geometryId": "fa49cfdb1832928e",
       "id": "Modesto_CA_2026",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Modesto Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
@@ -22998,10 +23453,10 @@
     {
       "bboxes": [
         [
-          -81.83182,
-          24.4897,
-          -80.2194,
-          25.36352
+          -81.81603,
+          24.53765,
+          -80.24662,
+          25.36336
         ]
       ],
       "best": false,
@@ -23012,7 +23467,7 @@
       "countryCodes": [
         "US"
       ],
-      "geometryId": "d5959162ecc66739",
+      "geometryId": "0660e64cac66c1fb",
       "id": "Monroe_Ortho_2023",
       "maxzoom": 19,
       "minzoom": 10,
@@ -23025,10 +23480,64 @@
     {
       "bboxes": [
         [
-          -81.83182,
-          24.4897,
-          -80.2194,
-          25.36352
+          -81.81603,
+          24.53765,
+          -80.24662,
+          25.36336
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "0660e64cac66c1fb",
+      "id": "Monroe_Ortho_2024",
+      "maxzoom": 19,
+      "minzoom": 10,
+      "name": "Monroe County Orthoimagery (2024)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -81.81603,
+          24.53765,
+          -80.24662,
+          25.36336
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "0660e64cac66c1fb",
+      "id": "Monroe_Ortho_2025",
+      "maxzoom": 19,
+      "minzoom": 10,
+      "name": "Monroe County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -81.81603,
+          24.53765,
+          -80.24662,
+          25.36336
         ]
       ],
       "best": false,
@@ -23039,11 +23548,11 @@
       "countryCodes": [
         "US"
       ],
-      "geometryId": "d5959162ecc66739",
-      "id": "Monroe_Ortho_2024",
+      "geometryId": "0660e64cac66c1fb",
+      "id": "Monroe_Ortho_2026",
       "maxzoom": 19,
       "minzoom": 10,
-      "name": "Monroe County Orthoimagery (2024)",
+      "name": "Monroe County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -23269,7 +23778,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -23306,6 +23815,32 @@
       "id": "MSB_Aerial_2025",
       "maxzoom": 19,
       "name": "MSB Aerial Imagery - Core Area (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -150.36604,
+          61.5734,
+          -149.56883,
+          62.61847
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "0204b16be42d6c25",
+      "id": "MSB_Aerial_2026",
+      "maxzoom": 19,
+      "name": "MSB Aerial Imagery - Area 2 (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -23668,6 +24203,32 @@
       "id": "Nassau_Ortho_2023",
       "maxzoom": 22,
       "name": "Nassau County Orthoimagery (2023)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.06935,
+          30.25709,
+          -81.41743,
+          30.83583
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "9e90b80e0014210a",
+      "id": "Nassau_Ortho_2026",
+      "maxzoom": 22,
+      "name": "Nassau County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -26736,6 +27297,32 @@
     {
       "bboxes": [
         [
+          145.69487,
+          15.1153,
+          145.80141,
+          15.27309
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "c52c5a288d663dc0",
+      "id": "NOAA_Typhoon_Sinlaku",
+      "maxzoom": 19,
+      "name": "NOAA NGS Typhoon Sinlaku Imagery (2026)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
           -124.79395,
           32.52547,
           -117.08544,
@@ -26743,7 +27330,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -26777,9 +27364,42 @@
         "US"
       ],
       "geometryId": "3813d7b5e9065e60",
-      "id": "NOAA_West_2026",
+      "id": "NOAA_West_2026a",
       "maxzoom": 19,
-      "name": "NOAA NGS West Coast Imagery (2026)",
+      "name": "NOAA NGS West Coast Imagery (2026 Flight A)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -124.79395,
+          43.69038,
+          -122.6963,
+          48.45881
+        ],
+        [
+          -118.55065,
+          32.77481,
+          -118.32582,
+          32.97717
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "CA",
+        "US"
+      ],
+      "geometryId": "a20f4df1b3da01ee",
+      "id": "NOAA_West_2026b",
+      "maxzoom": 19,
+      "name": "NOAA NGS West Coast Imagery (2026 Flight B)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -29467,7 +30087,7 @@
       ],
       "geometryId": "a59d2db4a7edb921",
       "id": "Orange_CA_2022",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Orange County Orthoimagery (2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -29495,7 +30115,7 @@
       "id": "Orange_Ortho_Latest",
       "maxzoom": 22,
       "minzoom": 9,
-      "name": "Orange County Orthoimagery (Latest)",
+      "name": "Orange County Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -32029,7 +32649,7 @@
           28.35005
         ]
       ],
-      "best": false,
+      "best": true,
       "category": "photo",
       "continents": [
         "north-america"
@@ -37730,9 +38350,9 @@
         "US"
       ],
       "geometryId": "8010bbcc594c4d4e",
-      "id": "Pinellas_Ortho_2023",
+      "id": "Pinellas_Ortho_2024",
       "maxzoom": 23,
-      "name": "Pinellas County Orthoimagery (2023)",
+      "name": "Pinellas County Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -37756,9 +38376,9 @@
         "US"
       ],
       "geometryId": "8010bbcc594c4d4e",
-      "id": "Pinellas_Ortho_2024",
+      "id": "Pinellas_Ortho_2025",
       "maxzoom": 23,
-      "name": "Pinellas County Orthoimagery (2024)",
+      "name": "Pinellas County Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -37773,7 +38393,7 @@
           28.18353
         ]
       ],
-      "best": false,
+      "best": true,
       "category": "photo",
       "continents": [
         "north-america"
@@ -37782,9 +38402,9 @@
         "US"
       ],
       "geometryId": "8010bbcc594c4d4e",
-      "id": "Pinellas_Ortho_2025",
+      "id": "Pinellas_Ortho_2026",
       "maxzoom": 23,
-      "name": "Pinellas County Orthoimagery (2025)",
+      "name": "Pinellas County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -39415,7 +40035,7 @@
       ],
       "geometryId": "22b20772f880a037",
       "id": "Roseville_CA_2023",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Roseville Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
@@ -39441,7 +40061,7 @@
       ],
       "geometryId": "22b20772f880a037",
       "id": "Roseville_CA_2024",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Roseville Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -39467,7 +40087,7 @@
       ],
       "geometryId": "22b20772f880a037",
       "id": "Roseville_CA_2025",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Roseville Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
@@ -39493,7 +40113,7 @@
       ],
       "geometryId": "22b20772f880a037",
       "id": "Roseville_CA_2026",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Roseville Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
@@ -39704,6 +40324,33 @@
     {
       "bboxes": [
         [
+          6.35451,
+          49.11081,
+          7.40585,
+          49.64026
+        ]
+      ],
+      "best": false,
+      "category": "elevation",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "DE",
+        "FR"
+      ],
+      "geometryId": "58e192e6abf4b709",
+      "id": "Saarland-DGM-shaded-relief",
+      "minzoom": 10,
+      "name": "Saarland DEM Shaded Relief",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
           6.34591,
           49.09621,
           7.43041,
@@ -39747,7 +40394,7 @@
       ],
       "geometryId": "da60e3e10ccfa208",
       "id": "Sacramento_CA_2022",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Sacramento County Orthoimagery (2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -39867,7 +40514,7 @@
           30.2611
         ]
       ],
-      "best": false,
+      "best": true,
       "category": "photo",
       "continents": [
         "north-america"
@@ -40075,7 +40722,7 @@
           27.5659
         ]
       ],
-      "best": false,
+      "best": true,
       "category": "photo",
       "continents": [
         "north-america"
@@ -40139,7 +40786,7 @@
       ],
       "geometryId": "fe247ed9d20fe8d2",
       "id": "San_Bernardino_CA_2023",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "San Bernardino County Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
@@ -40165,7 +40812,7 @@
       ],
       "geometryId": "fe247ed9d20fe8d2",
       "id": "San_Bernardino_CA_2024",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "San Bernardino County Orthoimagery (2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -40191,7 +40838,7 @@
       ],
       "geometryId": "fe247ed9d20fe8d2",
       "id": "San_Bernardino_CA_2025",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "San Bernardino County Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
@@ -40217,7 +40864,7 @@
       ],
       "geometryId": "fe247ed9d20fe8d2",
       "id": "San_Bernardino_CA_2026",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "San Bernardino County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
@@ -40536,7 +41183,7 @@
       ],
       "geometryId": "31f2421f8bc93496",
       "id": "San_Mateo_CA_2022",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "San Mateo County Orthoimagery (2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -40616,7 +41263,7 @@
       ],
       "geometryId": "c6ab56bb2b001a95",
       "id": "Santa_Clara_County_22w",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Santa Clara County Orthoimagery (Winter 2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -40642,7 +41289,7 @@
       ],
       "geometryId": "9d7104b1b89c524d",
       "id": "Santa_Clara_County_23s",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Santa Clara County Orthoimagery (Spring 2023)",
       "overlay": false,
       "requiresKeys": [],
@@ -40668,7 +41315,7 @@
       ],
       "geometryId": "9d7104b1b89c524d",
       "id": "Santa_Clara_County_24s",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Santa Clara County Orthoimagery (Spring 2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -40694,7 +41341,7 @@
       ],
       "geometryId": "c6ab56bb2b001a95",
       "id": "Santa_Clara_County_24w",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Santa Clara County Orthoimagery (Winter 2024)",
       "overlay": false,
       "requiresKeys": [],
@@ -40720,8 +41367,34 @@
       ],
       "geometryId": "c6ab56bb2b001a95",
       "id": "Santa_Clara_County_25w",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Santa Clara County Orthoimagery (Winter 2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -122.23957,
+          36.86111,
+          -121.16528,
+          37.5177
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "c6ab56bb2b001a95",
+      "id": "Santa_Clara_County_26w",
+      "maxzoom": 23,
+      "name": "Santa Clara County Orthoimagery (Winter 2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -40746,7 +41419,7 @@
       ],
       "geometryId": "a9b681f313c86448",
       "id": "Santa_Rosa_CA_2022",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Santa Rosa Orthoimagery (2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -40772,7 +41445,7 @@
       ],
       "geometryId": "a9b681f313c86448",
       "id": "Santa_Rosa_CA_2025",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Santa Rosa Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
@@ -40869,7 +41542,7 @@
           27.40096
         ]
       ],
-      "best": false,
+      "best": true,
       "category": "photo",
       "continents": [
         "north-america"
@@ -41072,39 +41745,13 @@
         "US"
       ],
       "geometryId": "5461a0a4d3a782ac",
-      "id": "Seminole_Ortho_2021",
-      "maxzoom": 19,
-      "name": "Seminole County Orthoimagery (2021)",
-      "overlay": false,
-      "requiresKeys": [],
-      "tileSize": 256,
-      "type": "tms"
-    },
-    {
-      "bboxes": [
-        [
-          -81.45972,
-          28.61057,
-          -80.98709,
-          28.87849
-        ]
-      ],
-      "best": false,
-      "category": "historicphoto",
-      "continents": [
-        "north-america"
-      ],
-      "countryCodes": [
-        "US"
-      ],
-      "geometryId": "5461a0a4d3a782ac",
       "id": "Seminole_Ortho_2023",
       "maxzoom": 23,
       "name": "Seminole County Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
-      "type": "tms"
+      "type": "wms"
     },
     {
       "bboxes": [
@@ -41142,7 +41789,7 @@
         ]
       ],
       "best": false,
-      "category": "photo",
+      "category": "historicphoto",
       "continents": [
         "north-america"
       ],
@@ -41153,6 +41800,32 @@
       "id": "Seminole_Ortho_2025",
       "maxzoom": 20,
       "name": "Seminole County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -81.47165,
+          28.59729,
+          -80.97245,
+          28.88628
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "37121329e8c6a5a6",
+      "id": "Seminole_Ortho_2026",
+      "maxzoom": 20,
+      "name": "Seminole County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -41397,6 +42070,32 @@
       "requiresKeys": [],
       "tileSize": 256,
       "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -2.50231,
+          41.90611,
+          -0.71652,
+          43.31655
+        ]
+      ],
+      "best": false,
+      "category": "map",
+      "continents": [
+        "europe"
+      ],
+      "countryCodes": [
+        "ES",
+        "FR"
+      ],
+      "geometryId": "65e525dcaa9dfbe9",
+      "id": "SITNA-base",
+      "name": "SITNA Mapa base",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
     },
     {
       "bboxes": [
@@ -41717,7 +42416,7 @@
       ],
       "geometryId": "f86863cf77291bd9",
       "id": "Solano_CA_2022",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Solano County Orthoimagery (2022)",
       "overlay": false,
       "requiresKeys": [],
@@ -41797,6 +42496,32 @@
       "id": "Solano_CA_2025",
       "maxzoom": 21,
       "name": "Solano County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -122.36092,
+          38.02604,
+          -121.6632,
+          38.49725
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "44227fa5d5cc087d",
+      "id": "Solano_CA_2026",
+      "maxzoom": 21,
+      "name": "Solano County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -42114,7 +42839,7 @@
       ],
       "geometryId": "6ddc77332c5e37bd",
       "id": "Sonoma_CA_2025",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "Sonoma County Orthoimagery (2025)",
       "overlay": false,
       "requiresKeys": [],
@@ -43182,12 +43907,38 @@
       ],
       "geometryId": "865e7ae9f805d568",
       "id": "Stockton_CA_2023",
-      "maxzoom": 23,
+      "maxzoom": 21,
       "name": "City of Stockton Orthoimagery (2023)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
       "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -121.47627,
+          37.85332,
+          -121.14584,
+          38.08723
+        ]
+      ],
+      "best": true,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "865e7ae9f805d568",
+      "id": "Stockton_CA_2026",
+      "maxzoom": 21,
+      "name": "City of Stockton Orthoimagery (2026)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
     },
     {
       "bboxes": [
@@ -44947,9 +45698,61 @@
         "US"
       ],
       "geometryId": "c194170b13ee97ae",
-      "id": "Union_Ortho_2019",
-      "maxzoom": 18,
-      "name": "Union County Orthoimagery (2019)",
+      "id": "Union_Ortho_2023",
+      "maxzoom": 20,
+      "name": "Union County Orthoimagery (2023)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "tms"
+    },
+    {
+      "bboxes": [
+        [
+          -80.84099,
+          34.80821,
+          -80.27023,
+          35.21714
+        ]
+      ],
+      "best": false,
+      "category": "historicphoto",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "c194170b13ee97ae",
+      "id": "Union_Ortho_2025",
+      "maxzoom": 20,
+      "name": "Union County Orthoimagery (2025)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -80.84099,
+          34.80821,
+          -80.27023,
+          35.21714
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "c194170b13ee97ae",
+      "id": "Union_Ortho_2026",
+      "maxzoom": 20,
+      "name": "Union County Orthoimagery (2026)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,
@@ -47447,6 +48250,33 @@
       "id": "wroclaw-orto2018",
       "maxzoom": 23,
       "name": "Wrocław: Orthophotomap 2018 (aerial image)",
+      "overlay": false,
+      "requiresKeys": [],
+      "tileSize": 256,
+      "type": "wms"
+    },
+    {
+      "bboxes": [
+        [
+          -82.64651,
+          37.19744,
+          -77.71889,
+          40.63883
+        ]
+      ],
+      "best": false,
+      "category": "photo",
+      "continents": [
+        "north-america"
+      ],
+      "countryCodes": [
+        "US"
+      ],
+      "geometryId": "ac5d2f4b7b7d76f7",
+      "id": "WVGISTC_Leaf_Off_Mosaic",
+      "maxzoom": 20,
+      "minzoom": 13,
+      "name": "WVGISTC Leaf-Off Aerial Imagery (Latest)",
       "overlay": false,
       "requiresKeys": [],
       "tileSize": 256,

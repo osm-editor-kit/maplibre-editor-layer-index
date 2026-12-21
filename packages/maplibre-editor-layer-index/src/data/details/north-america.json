@@ -122,12 +122,67 @@
     "attributionText": "Baker County Property Appraiser’s Office",
     "attributionUrl": "http://www.bakerpa.com/",
     "endDate": "2020",
+    "group": {
+      "id": "baker-county-orthoimagery",
+      "label": "2020",
+      "name": "Baker County Orthoimagery",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2020",
     "tiles": [
       "https://tiles.arcgis.com/tiles/HSWu3dhzHf7nZfIa/arcgis/rest/services/basemap_imagery_2020/MapServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://tiles.arcgis.com/tiles/HSWu3dhzHf7nZfIa/arcgis/rest/services/basemap_imagery_2020/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Baker_Ortho_2023": {
+    "attributionHtml": "<a href=\"http://www.bakerpa.com/\" target=\"_blank\" rel=\"noopener\">Baker County Property Appraiser’s Office</a>",
+    "attributionText": "Baker County Property Appraiser’s Office",
+    "attributionUrl": "http://www.bakerpa.com/",
+    "endDate": "2023",
+    "group": {
+      "id": "baker-county-orthoimagery",
+      "label": "2023",
+      "name": "Baker County Orthoimagery",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2023",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/HSWu3dhzHf7nZfIa/arcgis/rest/services/Basemap/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/HSWu3dhzHf7nZfIa/arcgis/rest/services/Basemap/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Baker_Ortho_2026": {
+    "attributionHtml": "<a href=\"http://www.bakerpa.com/\" target=\"_blank\" rel=\"noopener\">Baker County Property Appraiser’s Office</a>",
+    "attributionText": "Baker County Property Appraiser’s Office",
+    "attributionUrl": "http://www.bakerpa.com/",
+    "endDate": "2026",
+    "group": {
+      "id": "baker-county-orthoimagery",
+      "label": "2026",
+      "name": "Baker County Orthoimagery",
+      "order": 2
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/HSWu3dhzHf7nZfIa/arcgis/rest/services/Map1/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/HSWu3dhzHf7nZfIa/arcgis/rest/services/Map1/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Bend-2026": {
+    "attributionHtml": "<a href=\"https://data.bendoregon.gov/\" target=\"_blank\" rel=\"noopener\">City of Bend, Oregon</a>",
+    "attributionText": "City of Bend, Oregon",
+    "attributionUrl": "https://data.bendoregon.gov/",
+    "endDate": "2026",
+    "icon": "https://bendoregon.gov/wp-content/uploads/2026/01/cropped-cropped-cob-logo-nightcloud-192x192-1.png",
+    "licenseUrl": "https://data.bendoregon.gov/pages/terms-of-use",
+    "startDate": "2026",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/JisFYcK2mIVg9ueP/arcgis/rest/services/Imagery_2026_Final/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/JisFYcK2mIVg9ueP/arcgis/rest/services/Imagery_2026_Final/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Berkeley_CA_Latest": {
     "attributionHtml": "<a href=\"https://berkeleyca.gov/\" target=\"_blank\" rel=\"noopener\">City of Berkeley</a>",
@@ -371,28 +426,6 @@
     ],
     "urlTemplate": "https://gis.brevardfl.gov/gissrv/rest/services/Aerial_Photo/Y2026/MapServer/export?f=image&format=jpg&layers=show,0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
-  "Broward_Ortho_2021": {
-    "attributionHtml": "<a href=\"https://gisweb-adapters.bcpa.net/bcpawebmap_ex/bcpawebmap.aspx\" target=\"_blank\" rel=\"noopener\">Broward County Property Appraiser’s Office</a>",
-    "attributionText": "Broward County Property Appraiser’s Office",
-    "attributionUrl": "https://gisweb-adapters.bcpa.net/bcpawebmap_ex/bcpawebmap.aspx",
-    "availableProjections": [
-      "EPSG:3857"
-    ],
-    "endDate": "2021",
-    "group": {
-      "id": "broward-county-orthoimagery",
-      "label": "2021",
-      "name": "Broward County Orthoimagery",
-      "order": 0
-    },
-    "icon": "https://www.broward.org/Style%20Library/V7/img/Broward_logo_white2.png",
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2021",
-    "tiles": [
-      "https://gisweb-adapters.bcpa.net/arcgis/rest/services/BCPA_WEB_BASE_21/MapServer/export?f=image&format=jpg&layers=show,3&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
-    ],
-    "urlTemplate": "https://gisweb-adapters.bcpa.net/arcgis/rest/services/BCPA_WEB_BASE_21/MapServer/export?f=image&format=jpg&layers=show,3&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
-  },
   "Broward_Ortho_2022": {
     "attributionHtml": "<a href=\"https://gisweb-adapters.bcpa.net/bcpawebmap_ex/bcpawebmap.aspx\" target=\"_blank\" rel=\"noopener\">Broward County Property Appraiser’s Office</a>",
     "attributionText": "Broward County Property Appraiser’s Office",
@@ -405,7 +438,7 @@
       "id": "broward-county-orthoimagery",
       "label": "2022",
       "name": "Broward County Orthoimagery",
-      "order": 1
+      "order": 0
     },
     "icon": "https://www.broward.org/Style%20Library/V7/img/Broward_logo_white2.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -427,7 +460,7 @@
       "id": "broward-county-orthoimagery",
       "label": "2023",
       "name": "Broward County Orthoimagery",
-      "order": 2
+      "order": 1
     },
     "icon": "https://www.broward.org/Style%20Library/V7/img/Broward_logo_white2.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -449,7 +482,7 @@
       "id": "broward-county-orthoimagery",
       "label": "2024",
       "name": "Broward County Orthoimagery",
-      "order": 3
+      "order": 2
     },
     "icon": "https://www.broward.org/Style%20Library/V7/img/Broward_logo_white2.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -471,7 +504,7 @@
       "id": "broward-county-orthoimagery",
       "label": "2025",
       "name": "Broward County Orthoimagery",
-      "order": 4
+      "order": 3
     },
     "icon": "https://www.broward.org/Style%20Library/V7/img/Broward_logo_white2.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -493,7 +526,7 @@
       "id": "broward-county-orthoimagery",
       "label": "2026",
       "name": "Broward County Orthoimagery",
-      "order": 5
+      "order": 4
     },
     "icon": "https://www.broward.org/Style%20Library/V7/img/Broward_logo_white2.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -803,9 +836,9 @@
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/ak/CBJ.pdf",
     "startDate": "2013-06-11",
     "tiles": [
-      "https://epv.ci.juneau.ak.us/arcgis/rest/services/prod/aerial_layers_ipv/MapServer/export?f=image&format=jpg&layers=show:2&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
+      "https://gis.juneau.gov/juneau-gis/rest/services/prod/2013_aerial_layer/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://epv.ci.juneau.ak.us/arcgis/rest/services/prod/aerial_layers_ipv/MapServer/export?f=image&format=jpg&layers=show:2&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://gis.juneau.gov/juneau-gis/rest/services/prod/2013_aerial_layer/MapServer/export?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
   },
   "CBJ_Aerial_20230516": {
     "attributionHtml": "<a href=\"https://juneau.org/\" target=\"_blank\" rel=\"noopener\">City and Borough of Juneau</a>",
@@ -818,9 +851,9 @@
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/ak/CBJ.pdf",
     "startDate": "2023-05-16",
     "tiles": [
-      "https://epv.ci.juneau.ak.us/arcgis/rest/services/prod/aerial_layers_ipv/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
+      "https://gis.juneau.gov/juneau-gis/rest/services/prod/2023_aerial_layers_CBJ/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://epv.ci.juneau.ak.us/arcgis/rest/services/prod/aerial_layers_ipv/MapServer/export?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://gis.juneau.gov/juneau-gis/rest/services/prod/2023_aerial_layers_CBJ/MapServer/export?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
   },
   "CBJ_Aerial_20230618": {
     "attributionHtml": "<a href=\"https://juneau.org/\" target=\"_blank\" rel=\"noopener\">City and Borough of Juneau</a>",
@@ -833,9 +866,9 @@
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/ak/CBJ.pdf",
     "startDate": "2023-06-18",
     "tiles": [
-      "https://epv.ci.juneau.ak.us/arcgis/rest/services/prod/aerial_layers_ipv/MapServer/export?f=image&format=jpg&layers=show:1,4&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
+      "https://gis.juneau.gov/juneau-gis/rest/services/prod/2023_aerial_layers_CBJ/MapServer/export?f=image&format=jpg&layers=show:1&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://epv.ci.juneau.ak.us/arcgis/rest/services/prod/aerial_layers_ipv/MapServer/export?f=image&format=jpg&layers=show:1,4&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://gis.juneau.gov/juneau-gis/rest/services/prod/2023_aerial_layers_CBJ/MapServer/export?f=image&format=jpg&layers=show:1&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
   },
   "Charlotte_Ortho_2020": {
     "attributionHtml": "<a href=\"https://www.charlottecountyfl.gov/gis/\" target=\"_blank\" rel=\"noopener\">Charlotte County Geographic Information Systems</a>",
@@ -846,7 +879,7 @@
     ],
     "endDate": "2020",
     "group": {
-      "id": "charlotte-county-orthoimagery",
+      "id": "charlotte-county-orthoimagery--Charlotte_Ortho_2020",
       "label": "2020",
       "name": "Charlotte County Orthoimagery",
       "order": 0
@@ -882,7 +915,7 @@
     ],
     "endDate": "2023",
     "group": {
-      "id": "charlotte-county-orthoimagery",
+      "id": "charlotte-county-orthoimagery--Charlotte_Ortho_2020",
       "label": "2023",
       "name": "Charlotte County Orthoimagery",
       "order": 1
@@ -917,6 +950,12 @@
       "EPSG:3857"
     ],
     "endDate": "2025-01-12",
+    "group": {
+      "id": "charlotte-county-orthoimagery--Charlotte_Ortho_2025",
+      "label": "2025",
+      "name": "Charlotte County Orthoimagery",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2025-01-12",
     "tiles": [
@@ -924,26 +963,26 @@
     ],
     "urlTemplate": "https://agis.charlottecountyfl.gov/arcgis/rest/services/Aerials/Aerials2025/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
-  "Citrus_Ortho_2020": {
-    "attributionHtml": "<a href=\"https://www.citruspa.org/\" target=\"_blank\" rel=\"noopener\">Citrus County Property Appraiser's Office</a>",
-    "attributionText": "Citrus County Property Appraiser's Office",
-    "attributionUrl": "https://www.citruspa.org/",
+  "Charlotte_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.charlottecountyfl.gov/gis/\" target=\"_blank\" rel=\"noopener\">Charlotte County Geographic Information Systems</a>",
+    "attributionText": "Charlotte County Geographic Information Systems",
+    "attributionUrl": "https://www.charlottecountyfl.gov/gis/",
     "availableProjections": [
       "EPSG:3857"
     ],
-    "endDate": "2020-02",
+    "endDate": "2026",
     "group": {
-      "id": "citrus-county-orthoimagery",
-      "label": "2020",
-      "name": "Citrus County Orthoimagery",
-      "order": 0
+      "id": "charlotte-county-orthoimagery--Charlotte_Ortho_2025",
+      "label": "2026",
+      "name": "Charlotte County Orthoimagery",
+      "order": 1
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2019-12",
+    "startDate": "2026",
     "tiles": [
-      "https://gis.citruspa.org/arcgisweb/rest/services/Tyler/2020_Aerials/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://agis.charlottecountyfl.gov/arcgis/rest/services/Aerials/Aerials2026/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gis.citruspa.org/arcgisweb/rest/services/Tyler/2020_Aerials/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://agis.charlottecountyfl.gov/arcgis/rest/services/Aerials/Aerials2026/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Citrus_Ortho_2023": {
     "attributionHtml": "<a href=\"https://www.citruspa.org/\" target=\"_blank\" rel=\"noopener\">Citrus County Property Appraiser's Office</a>",
@@ -957,14 +996,32 @@
       "id": "citrus-county-orthoimagery",
       "label": "2023",
       "name": "Citrus County Orthoimagery",
-      "order": 1
+      "order": 0
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023-01",
     "tiles": [
-      "https://gis.citruspa.org/arcgisweb/rest/services/Tyler/2023_Aerials/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://maps.citruspa.org/hosting/rest/services/Cit_2023_Color_Aerials/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gis.citruspa.org/arcgisweb/rest/services/Tyler/2023_Aerials/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://maps.citruspa.org/hosting/rest/services/Cit_2023_Color_Aerials/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Citrus_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.citruspa.org/\" target=\"_blank\" rel=\"noopener\">Citrus County Property Appraiser's Office</a>",
+    "attributionText": "Citrus County Property Appraiser's Office",
+    "attributionUrl": "https://www.citruspa.org/",
+    "endDate": "2025-12",
+    "group": {
+      "id": "citrus-county-orthoimagery",
+      "label": "2026",
+      "name": "Citrus County Orthoimagery",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-11",
+    "tiles": [
+      "https://maps.citruspa.org/hosting/rest/services/NoMax_TY_2026_Color_aerials/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://maps.citruspa.org/hosting/rest/services/NoMax_TY_2026_Color_aerials/MapServer/tile/{zoom}/{y}/{x}"
   },
   "City_of_Dublin_OH_2023": {
     "attributionHtml": "<a href=\"https://dublinohiousa.gov/\" target=\"_blank\" rel=\"noopener\">City of Dublin</a>",
@@ -2168,12 +2225,81 @@
       "EPSG:3857"
     ],
     "endDate": "2023",
+    "group": {
+      "id": "jaxgis-duval-orthoimagery",
+      "label": "2023",
+      "name": "JaxGIS Duval Orthoimagery",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023",
     "tiles": [
       "https://maps.coj.net/coj/rest/services/imagery/Duval2023/MapServer/export?f=image&format=jpg&layers=show:3&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
     "urlTemplate": "https://maps.coj.net/coj/rest/services/imagery/Duval2023/MapServer/export?f=image&format=jpg&layers=show:3&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Duval_Ortho_2024": {
+    "attributionHtml": "<a href=\"https://maps.coj.net/jaxgis/\" target=\"_blank\" rel=\"noopener\">JaxGIS</a>",
+    "attributionText": "JaxGIS",
+    "attributionUrl": "https://maps.coj.net/jaxgis/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2024",
+    "group": {
+      "id": "jaxgis-duval-orthoimagery",
+      "label": "2024",
+      "name": "JaxGIS Duval Orthoimagery",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2024",
+    "tiles": [
+      "https://maps.coj.net/coj/rest/services/imagery/Duval2024/MapServer/export?f=image&format=jpg&layers=show:6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://maps.coj.net/coj/rest/services/imagery/Duval2024/MapServer/export?f=image&format=jpg&layers=show:6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Duval_Ortho_2025": {
+    "attributionHtml": "<a href=\"https://maps.coj.net/jaxgis/\" target=\"_blank\" rel=\"noopener\">JaxGIS</a>",
+    "attributionText": "JaxGIS",
+    "attributionUrl": "https://maps.coj.net/jaxgis/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2025",
+    "group": {
+      "id": "jaxgis-duval-orthoimagery",
+      "label": "2025",
+      "name": "JaxGIS Duval Orthoimagery",
+      "order": 2
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025",
+    "tiles": [
+      "https://maps.coj.net/coj/rest/services/imagery/Duval2025/MapServer/export?f=image&format=jpg&layers=show:3&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://maps.coj.net/coj/rest/services/imagery/Duval2025/MapServer/export?f=image&format=jpg&layers=show:3&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Duval_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://maps.coj.net/jaxgis/\" target=\"_blank\" rel=\"noopener\">JaxGIS</a>",
+    "attributionText": "JaxGIS",
+    "attributionUrl": "https://maps.coj.net/jaxgis/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "jaxgis-duval-orthoimagery",
+      "label": "2026",
+      "name": "JaxGIS Duval Orthoimagery",
+      "order": 3
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://maps.coj.net/coj/rest/services/imagery/Duval2026/MapServer/export?f=image&format=jpg&layers=show:3&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://maps.coj.net/coj/rest/services/imagery/Duval2026/MapServer/export?f=image&format=jpg&layers=show:3&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "DVRPC_2020_BucksPA": {
     "attributionHtml": "<a href=\"https://www.pasda.psu.edu/uci/DataSummary.aspx?dataset=3214\" target=\"_blank\" rel=\"noopener\">Delaware Valley Regional Planning Commission</a>",
@@ -2578,42 +2704,6 @@
     ],
     "urlTemplate": "https://imagery.pasda.psu.edu/arcgis/services/pasda/DVRPC2025/MapServer/WMSServer?format=image/jpeg&version=1.3.0&service=wms&request=getmap&layers=0&styles=&crs={proj}&width={width}&height={height}&bbox={bbox}"
   },
-  "Escambia_Ortho_2019": {
-    "attributionHtml": "<a href=\"https://www.fdot.gov/gis/aerialmain.shtm\" target=\"_blank\" rel=\"noopener\">Florida Department of Transportation</a>",
-    "attributionText": "Florida Department of Transportation",
-    "attributionUrl": "https://www.fdot.gov/gis/aerialmain.shtm",
-    "endDate": "2019",
-    "group": {
-      "id": "escambia-county-orthoimagery",
-      "label": "2019",
-      "name": "Escambia County Orthoimagery",
-      "order": 0
-    },
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2019",
-    "tiles": [
-      "https://arcgis5.roktech.net/arcgis/rest/services/escambia/orthos2019/MapServer/WMTS/tile/1.0.0/escambia_orthos2019/default/default028mm/{z}/{y}/{x}"
-    ],
-    "urlTemplate": "https://arcgis5.roktech.net/arcgis/rest/services/escambia/orthos2019/MapServer/WMTS/tile/1.0.0/escambia_orthos2019/default/default028mm/{zoom}/{y}/{x}"
-  },
-  "Escambia_Ortho_2022": {
-    "attributionHtml": "<a href=\"https://www.fdot.gov/gis/aerialmain.shtm\" target=\"_blank\" rel=\"noopener\">Florida Department of Transportation</a>",
-    "attributionText": "Florida Department of Transportation",
-    "attributionUrl": "https://www.fdot.gov/gis/aerialmain.shtm",
-    "endDate": "2022",
-    "group": {
-      "id": "escambia-county-orthoimagery",
-      "label": "2022",
-      "name": "Escambia County Orthoimagery",
-      "order": 1
-    },
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2022",
-    "tiles": [
-      "https://arcgis5.roktech.net/arcgis/rest/services/escambia/orthos2022/MapServer/WMTS/tile/1.0.0/escambia_orthos2022/default/default028mm/{z}/{y}/{x}"
-    ],
-    "urlTemplate": "https://arcgis5.roktech.net/arcgis/rest/services/escambia/orthos2022/MapServer/WMTS/tile/1.0.0/escambia_orthos2022/default/default028mm/{zoom}/{y}/{x}"
-  },
   "ETCOG24_NC_6in": {
     "attributionHtml": "<a href=\"https://www.etcog.org/\" target=\"_blank\" rel=\"noopener\">East Texas Council of Governments (ETCOG)</a>",
     "attributionText": "East Texas Council of Governments (ETCOG)",
@@ -2745,9 +2835,9 @@
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2019-12",
     "tiles": [
-      "https://ca.dep.state.fl.us/arcgis/rest/services/Imagery/Aerial_Imagery_2020/ImageServer/exportImage?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
+      "https://ca.dep.state.fl.us/image/rest/services/FDOT_Yearly_Aerials/Aerial_Imagery_2020/ImageServer/exportImage?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
     ],
-    "urlTemplate": "https://ca.dep.state.fl.us/arcgis/rest/services/Imagery/Aerial_Imagery_2020/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
+    "urlTemplate": "https://ca.dep.state.fl.us/image/rest/services/FDOT_Yearly_Aerials/Aerial_Imagery_2020/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
   },
   "Florida_DEP_Ortho_2021": {
     "attributionHtml": "<a href=\"https://floridadep.gov/\" target=\"_blank\" rel=\"noopener\">Florida Department of Environmental Protection</a>",
@@ -2762,15 +2852,21 @@
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2020-12-03",
     "tiles": [
-      "https://ca.dep.state.fl.us/arcgis/rest/services/Imagery/Aerial_Imagery_2021/ImageServer/exportImage?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
+      "https://ca.dep.state.fl.us/image/rest/services/FDOT_Yearly_Aerials/Aerial_Imagery_2021/ImageServer/exportImage?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
     ],
-    "urlTemplate": "https://ca.dep.state.fl.us/arcgis/rest/services/Imagery/Aerial_Imagery_2021/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
+    "urlTemplate": "https://ca.dep.state.fl.us/image/rest/services/FDOT_Yearly_Aerials/Aerial_Imagery_2021/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
   },
   "FNSB_Aerial_2023": {
     "attributionHtml": "<a href=\"https://fnsb.gov/\" target=\"_blank\" rel=\"noopener\">Fairbanks North Star Borough</a>",
     "attributionText": "Fairbanks North Star Borough",
     "attributionUrl": "https://fnsb.gov/",
     "endDate": "2023",
+    "group": {
+      "id": "fnsb-aerial-imagery",
+      "label": "2023",
+      "name": "FNSB Aerial Imagery",
+      "order": 0
+    },
     "icon": "https://gisportal.fnsb.gov/enterprise/sharing/rest/content/items/dcddc0ef4522420188e14f1bb0c66c7f/resources/inConfig/6788966698574785.png",
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/ak/FNSB.pdf",
     "startDate": "2023",
@@ -2778,6 +2874,25 @@
       "https://gisportal.fnsb.gov/image/rest/services/Imagery_2023_Pict_Fairbanks/MapServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://gisportal.fnsb.gov/image/rest/services/Imagery_2023_Pict_Fairbanks/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "FNSB_Aerial_2026": {
+    "attributionHtml": "<a href=\"https://fnsb.gov/\" target=\"_blank\" rel=\"noopener\">Fairbanks North Star Borough</a>",
+    "attributionText": "Fairbanks North Star Borough",
+    "attributionUrl": "https://fnsb.gov/",
+    "endDate": "2026",
+    "group": {
+      "id": "fnsb-aerial-imagery",
+      "label": "2026",
+      "name": "FNSB Aerial Imagery",
+      "order": 1
+    },
+    "icon": "https://gisportal.fnsb.gov/enterprise/sharing/rest/content/items/dcddc0ef4522420188e14f1bb0c66c7f/resources/inConfig/6788966698574785.png",
+    "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/ak/FNSB.pdf",
+    "startDate": "2026",
+    "tiles": [
+      "https://gisportal.fnsb.gov/image/rest/services/Imagery_2026_Pictometry_Fairbanks/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://gisportal.fnsb.gov/image/rest/services/Imagery_2026_Pictometry_Fairbanks/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Franklin_OH_2021": {
     "attributionHtml": "<a href=\"https://auditor-fca.opendata.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Franklin County Auditor, State of Ohio</a>",
@@ -3386,6 +3501,12 @@
       "EPSG:3857"
     ],
     "endDate": "2023-01-06",
+    "group": {
+      "id": "hillsborough-county-orthoimagery",
+      "label": "2023",
+      "name": "Hillsborough County Orthoimagery",
+      "order": 0
+    },
     "icon": "https://www.hillsboroughcounty.org/library/hillsborough/system/logos/hc-logo-horizontal-rgb_drkbgrd.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2022-11-02",
@@ -3393,6 +3514,25 @@
       "https://maps.hillsboroughcounty.org/arcgis/rest/services/Aerials/HC_Aerials_2023_WGS/ImageServer/exportImage?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
     ],
     "urlTemplate": "https://maps.hillsboroughcounty.org/arcgis/rest/services/Aerials/HC_Aerials_2023_WGS/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
+  },
+  "Hillsborough_Ortho_2025": {
+    "attributionHtml": "<a href=\"https://www.hillsboroughcounty.org/en/about-hillsborough/open-data/geospatial-services\" target=\"_blank\" rel=\"noopener\">Hillsborough County Zoning Information & Counseling</a>",
+    "attributionText": "Hillsborough County Zoning Information & Counseling",
+    "attributionUrl": "https://www.hillsboroughcounty.org/en/about-hillsborough/open-data/geospatial-services",
+    "endDate": "2025-01-25",
+    "group": {
+      "id": "hillsborough-county-orthoimagery",
+      "label": "2025",
+      "name": "Hillsborough County Orthoimagery",
+      "order": 1
+    },
+    "icon": "https://www.hillsboroughcounty.org/library/hillsborough/system/logos/hc-logo-horizontal-rgb_drkbgrd.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2024-11-05",
+    "tiles": [
+      "https://maps.hillsboroughcounty.org/arcgis/rest/services/AerialsNew/Aerials_2025/ImageServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://maps.hillsboroughcounty.org/arcgis/rest/services/AerialsNew/Aerials_2025/ImageServer/tile/{zoom}/{y}/{x}"
   },
   "img.nj.gov-Infrared2015": {
     "attributionHtml": "<a href=\"https://njgin.state.nj.us/NJ_NJGINExplorer/ShowMetadata.jsp?docId=188471FF-2803-4145-A5AD-605DE86D3B4D\" target=\"_blank\" rel=\"noopener\">NJ Office of Information Technology (NJOIT), Office of Geographic Information Systems (OGIS)</a>",
@@ -3913,69 +4053,12 @@
     ],
     "urlTemplate": "https://mapsvr.tol.ca/arcgisext02/rest/services/CachedServices/Ortho_2025/MapServer/export?bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}&format=jpeg&f=image"
   },
-  "Lee_Ortho_2021": {
-    "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
-    "attributionText": "Lee County GIS",
-    "attributionUrl": "https://www.leegov.com/gis/data/aerials",
-    "availableProjections": [
-      "EPSG:2237",
-      "EPSG:3857"
-    ],
-    "endDate": "2021-03-08",
-    "group": {
-      "id": "lee-county-orthoimagery",
-      "label": "2021",
-      "name": "Lee County Orthoimagery",
-      "order": 0
-    },
-    "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2021-01-01",
-    "tiles": [
-      "https://gissvr4.leepa.org/gissvr/rest/services/AP2021Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
-    ],
-    "urlTemplate": "https://gissvr4.leepa.org/gissvr/rest/services/AP2021Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
-  },
-  "Lee_Ortho_2022_Q1": {
-    "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
-    "attributionText": "Lee County GIS",
-    "attributionUrl": "https://www.leegov.com/gis/data/aerials",
-    "availableProjections": [
-      "EPSG:2237",
-      "EPSG:3857"
-    ],
-    "endDate": "2022-03-11",
-    "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2022-01-01",
-    "tiles": [
-      "https://gissvr4.leepa.org/gissvr/rest/services/AP2022Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
-    ],
-    "urlTemplate": "https://gissvr4.leepa.org/gissvr/rest/services/AP2022Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
-  },
-  "Lee_Ortho_2022_Q4": {
-    "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
-    "attributionText": "Lee County GIS",
-    "attributionUrl": "https://www.leegov.com/gis/data/aerials",
-    "availableProjections": [
-      "EPSG:2237",
-      "EPSG:3857"
-    ],
-    "endDate": "2022-12-31",
-    "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2022-10-01",
-    "tiles": [
-      "https://gissvr4.leepa.org/gissvr/rest/services/AP2022q4Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
-    ],
-    "urlTemplate": "https://gissvr4.leepa.org/gissvr/rest/services/AP2022q4Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
-  },
   "Lee_Ortho_2023": {
     "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
     "attributionText": "Lee County GIS",
     "attributionUrl": "https://www.leegov.com/gis/data/aerials",
     "availableProjections": [
-      "EPSG:2237",
+      "EPSG:6443",
       "EPSG:3857"
     ],
     "endDate": "2023-01-29",
@@ -3983,22 +4066,22 @@
       "id": "lee-county-orthoimagery",
       "label": "2023",
       "name": "Lee County Orthoimagery",
-      "order": 1
+      "order": 0
     },
     "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023-01-05",
     "tiles": [
-      "https://gissvr4.leepa.org/gissvr/rest/services/AP2023Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2023/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gissvr4.leepa.org/gissvr/rest/services/AP2023Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2023/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Lee_Ortho_2024": {
     "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
     "attributionText": "Lee County GIS",
     "attributionUrl": "https://www.leegov.com/gis/data/aerials",
     "availableProjections": [
-      "EPSG:2237",
+      "EPSG:6443",
       "EPSG:3857"
     ],
     "endDate": "2024-03-11",
@@ -4006,27 +4089,67 @@
       "id": "lee-county-orthoimagery",
       "label": "2024",
       "name": "Lee County Orthoimagery",
-      "order": 2
+      "order": 1
     },
     "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2024-01-08",
     "tiles": [
-      "https://gissvr4.leepa.org/gissvr/rest/services/AP2024Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2024/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gissvr4.leepa.org/gissvr/rest/services/AP2024Pict/MapServer/export?f=image&format=jpg&layers=0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2024/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Lee_Ortho_2025": {
+    "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
+    "attributionText": "Lee County GIS",
+    "attributionUrl": "https://www.leegov.com/gis/data/aerials",
+    "availableProjections": [
+      "EPSG:6443",
+      "EPSG:3857"
+    ],
+    "endDate": "2025-03-11",
+    "group": {
+      "id": "lee-county-orthoimagery",
+      "label": "2025",
+      "name": "Lee County Orthoimagery",
+      "order": 2
+    },
+    "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-01-01",
+    "tiles": [
+      "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2025/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2025/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Lee_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.leegov.com/gis/data/aerials\" target=\"_blank\" rel=\"noopener\">Lee County GIS</a>",
+    "attributionText": "Lee County GIS",
+    "attributionUrl": "https://www.leegov.com/gis/data/aerials",
+    "availableProjections": [
+      "EPSG:6443",
+      "EPSG:3857"
+    ],
+    "endDate": "2026-03-22",
+    "group": {
+      "id": "lee-county-orthoimagery",
+      "label": "2026",
+      "name": "Lee County Orthoimagery",
+      "order": 3
+    },
+    "icon": "https://www.arcgis.com/sharing/rest/content/items/ccd6da9acc7143ce822661ba11ee2017/resources/Lee-County-icon.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-12-31",
+    "tiles": [
+      "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2026/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://gisimageserver.leegov.com/imageserver/rest/services/Aerials/Aerials2026/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Leon_Ortho_2022_CIR": {
     "attributionHtml": "<a href=\"https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS\" target=\"_blank\" rel=\"noopener\">Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners</a>",
     "attributionText": "Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners",
     "attributionUrl": "https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS",
     "endDate": "2022-02",
-    "group": {
-      "id": "tallahassee-leon-county-orthoimagery-cir",
-      "label": "2022",
-      "name": "Tallahassee - Leon County Orthoimagery (CIR)",
-      "order": 0
-    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2022-02",
     "tiles": [
@@ -4057,12 +4180,6 @@
     "attributionText": "Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners",
     "attributionUrl": "https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS",
     "endDate": "2024-02",
-    "group": {
-      "id": "tallahassee-leon-county-orthoimagery-cir",
-      "label": "2024",
-      "name": "Tallahassee - Leon County Orthoimagery (CIR)",
-      "order": 1
-    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2024-02",
     "tiles": [
@@ -4087,6 +4204,54 @@
       "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2024_Color_Leon_County_FL/MapServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2024_Color_Leon_County_FL/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Leon_Ortho_2025_CIR": {
+    "attributionHtml": "<a href=\"https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS\" target=\"_blank\" rel=\"noopener\">Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners</a>",
+    "attributionText": "Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners",
+    "attributionUrl": "https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS",
+    "endDate": "2025-02",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-02",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2025_Color_Infrared_Leon_County_FL/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2025_Color_Infrared_Leon_County_FL/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Leon_Ortho_2025_RGB": {
+    "attributionHtml": "<a href=\"https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS\" target=\"_blank\" rel=\"noopener\">Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners</a>",
+    "attributionText": "Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners",
+    "attributionUrl": "https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS",
+    "endDate": "2025-02",
+    "group": {
+      "id": "tallahassee-leon-county-orthoimagery-rgb",
+      "label": "2025",
+      "name": "Tallahassee - Leon County Orthoimagery (RGB)",
+      "order": 2
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-02",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2025_Color_Leon_County_FL/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2025_Color_Leon_County_FL/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Leon_Ortho_2026_RGB": {
+    "attributionHtml": "<a href=\"https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS\" target=\"_blank\" rel=\"noopener\">Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners</a>",
+    "attributionText": "Tallahassee - Leon County GIS, Leon County Property Appraiser’s Office, Leon County Board of County Commissioners",
+    "attributionUrl": "https://cms.leoncountyfl.gov/Home/Departments/MIS-GIS/Tallahassee-Leon-County-GIS",
+    "endDate": "2026-02",
+    "group": {
+      "id": "tallahassee-leon-county-orthoimagery-rgb",
+      "label": "2026",
+      "name": "Tallahassee - Leon County Orthoimagery (RGB)",
+      "order": 3
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026-02",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2026_Color_Leon_County_FL/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/ptvDyBs1KkcwzQNJ/arcgis/rest/services/Imagery_2026_Color_Leon_County_FL/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Licking_OH_2023": {
     "attributionHtml": "<a href=\"https://lickingcounty.gov/\" target=\"_blank\" rel=\"noopener\">Licking County, State of Ohio</a>",
@@ -4544,54 +4709,17 @@
     ],
     "urlTemplate": "https://gis.maine.gov/image/rest/services/Municipal/orthoMunicipalWindham2022/ImageServer/WMSServer?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=orthoMunicipalWindham2022&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
-  "Manatee_Ortho_2021": {
-    "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",
-    "attributionText": "Manatee County GIS",
-    "attributionUrl": "https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems",
-    "availableProjections": [
-      "EPSG:2237",
-      "EPSG:2882",
-      "EPSG:3857",
-      "EPSG:4326",
-      "EPSG:6443"
-    ],
-    "endDate": "2021",
-    "group": {
-      "id": "manatee-county-orthoimagery",
-      "label": "2021",
-      "name": "Manatee County Orthoimagery",
-      "order": 0
-    },
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2021",
-    "tiles": [
-      "https://www.mymanatee.org/lizardtech/iserv/ows?LAYERS=2021_webmercator&STYLES=&SRS=EPSG:3857&BBOX={bbox-epsg-3857}&FORMAT=image/jpeg&WIDTH=256&HEIGHT=256&VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap"
-    ],
-    "urlTemplate": "https://www.mymanatee.org/lizardtech/iserv/ows?LAYERS=2021_webmercator&STYLES=&SRS={proj}&BBOX={bbox}&FORMAT=image/jpeg&WIDTH={width}&HEIGHT={height}&VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap"
-  },
-  "Manatee_Ortho_2022": {
-    "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",
-    "attributionText": "Manatee County GIS",
-    "attributionUrl": "https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems",
-    "endDate": "2022",
-    "group": {
-      "id": "manatee-county-orthoimagery",
-      "label": "2022",
-      "name": "Manatee County Orthoimagery",
-      "order": 1
-    },
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2022",
-    "tiles": [
-      "https://www.mymanatee.org/gisimg/rest/services/POST_IAN_IMAGERY/POST_IAN_IMAGERY_2022/ImageServer/tile/{z}/{y}/{x}"
-    ],
-    "urlTemplate": "https://www.mymanatee.org/gisimg/rest/services/POST_IAN_IMAGERY/POST_IAN_IMAGERY_2022/ImageServer/tile/{zoom}/{y}/{x}"
-  },
   "Manatee_Ortho_2023_CIR": {
     "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",
     "attributionText": "Manatee County GIS",
     "attributionUrl": "https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems",
     "endDate": "2023-03-16",
+    "group": {
+      "id": "manatee-county-orthoimagery-infrared",
+      "label": "2023",
+      "name": "Manatee County Orthoimagery Infrared",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2022-11-18",
     "tiles": [
@@ -4608,7 +4736,7 @@
       "id": "manatee-county-orthoimagery",
       "label": "2023",
       "name": "Manatee County Orthoimagery",
-      "order": 2
+      "order": 0
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2022-11-18",
@@ -4616,6 +4744,42 @@
       "https://www.mymanatee.org/gisimg/rest/services/2023/AERIAL_2023_RGB/ImageServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://www.mymanatee.org/gisimg/rest/services/2023/AERIAL_2023_RGB/ImageServer/tile/{zoom}/{y}/{x}"
+  },
+  "Manatee_Ortho_2025_CIR": {
+    "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",
+    "attributionText": "Manatee County GIS",
+    "attributionUrl": "https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems",
+    "endDate": "2025-01-25",
+    "group": {
+      "id": "manatee-county-orthoimagery-infrared",
+      "label": "2025",
+      "name": "Manatee County Orthoimagery Infrared",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2024-12-23",
+    "tiles": [
+      "https://www.mymanatee.org/gisimg/rest/services/2025/AERIAL_2025_CIR/ImageServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://www.mymanatee.org/gisimg/rest/services/2025/AERIAL_2025_CIR/ImageServer/tile/{zoom}/{y}/{x}"
+  },
+  "Manatee_Ortho_2025_RGB": {
+    "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",
+    "attributionText": "Manatee County GIS",
+    "attributionUrl": "https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems",
+    "endDate": "2025-01-25",
+    "group": {
+      "id": "manatee-county-orthoimagery",
+      "label": "2025",
+      "name": "Manatee County Orthoimagery",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2024-12-13",
+    "tiles": [
+      "https://www.mymanatee.org/gisimg/rest/services/2025/AERIAL_2025_RGB/ImageServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://www.mymanatee.org/gisimg/rest/services/2025/AERIAL_2025_RGB/ImageServer/tile/{zoom}/{y}/{x}"
   },
   "Manatee_Ortho_Latest": {
     "attributionHtml": "<a href=\"https://www.mymanatee.org/departments/information_technology_services/geographic_information_systems\" target=\"_blank\" rel=\"noopener\">Manatee County GIS</a>",
@@ -4687,6 +4851,28 @@
       "https://mantecagisweb.ci.manteca.ca.us/server/rest/services/Basemaps/2025/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
     "urlTemplate": "https://mantecagisweb.ci.manteca.ca.us/server/rest/services/Basemaps/2025/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Manteca_CA_2026": {
+    "attributionHtml": "<a href=\"https://www.manteca.gov/\" target=\"_blank\" rel=\"noopener\">City of Manteca</a>",
+    "attributionText": "City of Manteca",
+    "attributionUrl": "https://www.manteca.gov/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "city-of-manteca-orthoimagery",
+      "label": "2026",
+      "name": "City of Manteca Orthoimagery",
+      "order": 2
+    },
+    "icon": "https://www.manteca.gov/ImageRepository/Document?documentID=106",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/California#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://mantecagisweb.ci.manteca.ca.us/server/rest/services/Basemaps/2026/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://mantecagisweb.ci.manteca.ca.us/server/rest/services/Basemaps/2026/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Maple-Ridge-1978": {
     "attributionHtml": "<a href=\"https://www.mapleridge.ca/terms-use#OpenGovernmentLicenceMapleRidge\" target=\"_blank\" rel=\"noopener\">Contains information licensed under the Open Government Licence – Maple Ridge</a>",
@@ -4883,6 +5069,12 @@
       "EPSG:2237"
     ],
     "endDate": "2023",
+    "group": {
+      "id": "marion-county-orthoimagery",
+      "label": "2023",
+      "name": "Marion County Orthoimagery",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023",
     "tiles": [
@@ -4890,28 +5082,46 @@
     ],
     "urlTemplate": "https://gis.marionfl.org/image/rest/services/Aerials/Aerials_2023/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
-  "Martin_Ortho_2021": {
-    "attributionHtml": "<a href=\"https://data-mcgov.opendata.arcgis.com/datasets/2021-imagery\" target=\"_blank\" rel=\"noopener\">Martin County</a>",
-    "attributionText": "Martin County",
-    "attributionUrl": "https://data-mcgov.opendata.arcgis.com/datasets/2021-imagery",
+  "Marion_Ortho_2024": {
+    "attributionHtml": "<a href=\"https://www.marionfl.org/\" target=\"_blank\" rel=\"noopener\">Marion County</a>",
+    "attributionText": "Marion County",
+    "attributionUrl": "https://www.marionfl.org/",
     "availableProjections": [
       "EPSG:3857",
       "EPSG:4326",
-      "EPSG:6438"
+      "EPSG:2237"
     ],
-    "endDate": "2021-01-05",
+    "endDate": "2024",
     "group": {
-      "id": "martin-county-orthoimagery",
-      "label": "2021",
-      "name": "Martin County Orthoimagery",
-      "order": 0
+      "id": "marion-county-orthoimagery",
+      "label": "2024",
+      "name": "Marion County Orthoimagery",
+      "order": 1
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2020-12-18",
+    "startDate": "2024",
     "tiles": [
-      "https://geoweb.martin.fl.us/raster/services/2021_Imagery/ImageServer/WMSServer?format=image/jpeg&version=1.3.0&service=wms&request=getmap&layers=0&styles=&crs=EPSG:3857&width=256&height=256&bbox={bbox-epsg-3857}"
+      "https://gis.marionfl.org/image/rest/services/Aerials/Aerials2024/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://geoweb.martin.fl.us/raster/services/2021_Imagery/ImageServer/WMSServer?format=image/jpeg&version=1.3.0&service=wms&request=getmap&layers=0&styles=&crs={proj}&width={width}&height={height}&bbox={bbox}"
+    "urlTemplate": "https://gis.marionfl.org/image/rest/services/Aerials/Aerials2024/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Marion_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.marionfl.org/\" target=\"_blank\" rel=\"noopener\">Marion County</a>",
+    "attributionText": "Marion County",
+    "attributionUrl": "https://www.marionfl.org/",
+    "endDate": "2026-01-30",
+    "group": {
+      "id": "marion-county-orthoimagery",
+      "label": "2026",
+      "name": "Marion County Orthoimagery",
+      "order": 2
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-12-16",
+    "tiles": [
+      "https://gis.marionfl.org/image/rest/services/Aerials/Aerial2026/ImageServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://gis.marionfl.org/image/rest/services/Aerials/Aerial2026/ImageServer/tile/{zoom}/{y}/{x}"
   },
   "Martin_Ortho_2022": {
     "attributionHtml": "<a href=\"https://data-mcgov.opendata.arcgis.com/datasets/2022-imagery\" target=\"_blank\" rel=\"noopener\">Martin County</a>",
@@ -4927,7 +5137,7 @@
       "id": "martin-county-orthoimagery",
       "label": "2022",
       "name": "Martin County Orthoimagery",
-      "order": 1
+      "order": 0
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2022-01-14",
@@ -4950,7 +5160,7 @@
       "id": "martin-county-orthoimagery",
       "label": "2023",
       "name": "Martin County Orthoimagery",
-      "order": 2
+      "order": 1
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023-01-06",
@@ -4973,7 +5183,7 @@
       "id": "martin-county-orthoimagery",
       "label": "2024",
       "name": "Martin County Orthoimagery",
-      "order": 3
+      "order": 2
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023-12-15",
@@ -4981,6 +5191,52 @@
       "https://geoweb.martin.fl.us/raster/rest/services/2024_Imagery/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
     "urlTemplate": "https://geoweb.martin.fl.us/raster/rest/services/2024_Imagery/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Martin_Ortho_2025": {
+    "attributionHtml": "<a href=\"https://data-mcgov.opendata.arcgis.com/datasets/2025-imagery\" target=\"_blank\" rel=\"noopener\">Martin County</a>",
+    "attributionText": "Martin County",
+    "attributionUrl": "https://data-mcgov.opendata.arcgis.com/datasets/2025-imagery",
+    "availableProjections": [
+      "EPSG:3857",
+      "EPSG:4326",
+      "EPSG:6438"
+    ],
+    "endDate": "2025-01-09",
+    "group": {
+      "id": "martin-county-orthoimagery",
+      "label": "2025",
+      "name": "Martin County Orthoimagery",
+      "order": 3
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025-01-03",
+    "tiles": [
+      "https://geoweb.martin.fl.us/raster/rest/services/2025_Imagery/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://geoweb.martin.fl.us/raster/rest/services/2025_Imagery/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Martin_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://data-mcgov.opendata.arcgis.com/datasets/2026-imagery\" target=\"_blank\" rel=\"noopener\">Martin County</a>",
+    "attributionText": "Martin County",
+    "attributionUrl": "https://data-mcgov.opendata.arcgis.com/datasets/2026-imagery",
+    "availableProjections": [
+      "EPSG:3857",
+      "EPSG:4326",
+      "EPSG:6438"
+    ],
+    "endDate": "2026-02-02",
+    "group": {
+      "id": "martin-county-orthoimagery",
+      "label": "2026",
+      "name": "Martin County Orthoimagery",
+      "order": 4
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026-01-27",
+    "tiles": [
+      "https://geoweb.martin.fl.us/raster/rest/services/2026_Imagery/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://geoweb.martin.fl.us/raster/rest/services/2026_Imagery/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "MassGIS_2021_Aerial": {
     "attributionHtml": "<a href=\"https://www.mass.gov/info-details/massgis-data-2021-aerial-imagery\" target=\"_blank\" rel=\"noopener\">MassGIS</a>",
@@ -5214,7 +5470,7 @@
     ],
     "endDate": "2018",
     "group": {
-      "id": "mesa-county-gis-valleywide",
+      "id": "mesa-county-gis-valleywide--MCGIS-County-Valleywide-Imagery-2018",
       "label": "2018",
       "name": "Mesa County GIS Valleywide",
       "order": 0
@@ -5236,7 +5492,7 @@
     ],
     "endDate": "2020",
     "group": {
-      "id": "mesa-county-gis-valleywide",
+      "id": "mesa-county-gis-valleywide--MCGIS-County-Valleywide-Imagery-2018",
       "label": "2020",
       "name": "Mesa County GIS Valleywide",
       "order": 1
@@ -5260,7 +5516,7 @@
     ],
     "endDate": "2022",
     "group": {
-      "id": "mesa-county-gis-valleywide",
+      "id": "mesa-county-gis-valleywide--MCGIS-County-Valleywide-Imagery-2018",
       "label": "2022",
       "name": "Mesa County GIS Valleywide",
       "order": 2
@@ -5283,6 +5539,12 @@
       "EPSG:4326"
     ],
     "endDate": "2024",
+    "group": {
+      "id": "mesa-county-gis-valleywide--MCGIS-County-Valleywide-Imagery-2024",
+      "label": "2024",
+      "name": "Mesa County GIS Valleywide",
+      "order": 0
+    },
     "icon": "https://gis.mesacounty.us/globalassets/images/county-logos/mesa-county-logo.png",
     "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/co/Mesa_County_Data.pdf",
     "startDate": "2024",
@@ -5290,6 +5552,30 @@
       "https://mcgis.mesacounty.us/imagery/rest/services/Mosaic_Datasets/City_County_2024/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
     ],
     "urlTemplate": "https://mcgis.mesacounty.us/imagery/rest/services/Mosaic_Datasets/City_County_2024/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
+  },
+  "MCGIS-County-Valleywide-Imagery-2026": {
+    "attributionHtml": "<a href=\"https://gis.mesacounty.us/\" target=\"_blank\" rel=\"noopener\">Mesa County GIS</a>",
+    "attributionText": "Mesa County GIS",
+    "attributionUrl": "https://gis.mesacounty.us/",
+    "availableProjections": [
+      "EPSG:3742",
+      "EPSG:3857",
+      "EPSG:4326"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "mesa-county-gis-valleywide--MCGIS-County-Valleywide-Imagery-2024",
+      "label": "2026",
+      "name": "Mesa County GIS Valleywide",
+      "order": 1
+    },
+    "icon": "https://gis.mesacounty.us/globalassets/images/county-logos/mesa-county-logo.png",
+    "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/co/Mesa_County_Data.pdf",
+    "startDate": "2026",
+    "tiles": [
+      "https://mcgis.mesacounty.us/imagery/rest/services/Mosaic_Datasets/City_County_2026/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://mcgis.mesacounty.us/imagery/rest/services/Mosaic_Datasets/City_County_2026/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
   },
   "mdgeodata.md.gov-MD_SixInchImagery": {
     "attributionHtml": "<a href=\"https://imap.maryland.gov\" target=\"_blank\" rel=\"noopener\">MD iMAP, DoIT</a>",
@@ -5479,6 +5765,12 @@
     "attributionText": "Connecticut Metropolitan Council of Governments",
     "attributionUrl": "https://ctmetro.org/gis-shared-services/",
     "endDate": "2020",
+    "group": {
+      "id": "metrocog-orthoimagery",
+      "label": "2020",
+      "name": "MetroCOG Orthoimagery",
+      "order": 0
+    },
     "icon": "https://ctmetro.org/wp-content/uploads/2019/12/metrocog-logo.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Connecticut/MetroCOG",
     "startDate": "2020",
@@ -5486,6 +5778,25 @@
       "https://maps.ctmetro.org/server/rest/services/MetroCOG/MetroCOG_2020_Aerial/MapServer/WMTS/tile/1.0.0/MetroCOG_MetroCOG_2020_Aerial/default/default028mm/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://maps.ctmetro.org/server/rest/services/MetroCOG/MetroCOG_2020_Aerial/MapServer/WMTS/tile/1.0.0/MetroCOG_MetroCOG_2020_Aerial/default/default028mm/{zoom}/{y}/{x}"
+  },
+  "MetroCOG_Ortho_2024": {
+    "attributionHtml": "<a href=\"https://ctmetro.org/gis-shared-services/\" target=\"_blank\" rel=\"noopener\">Connecticut Metropolitan Council of Governments</a>",
+    "attributionText": "Connecticut Metropolitan Council of Governments",
+    "attributionUrl": "https://ctmetro.org/gis-shared-services/",
+    "endDate": "2024",
+    "group": {
+      "id": "metrocog-orthoimagery",
+      "label": "2024",
+      "name": "MetroCOG Orthoimagery",
+      "order": 1
+    },
+    "icon": "https://ctmetro.org/wp-content/uploads/2019/12/metrocog-logo.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Connecticut/MetroCOG",
+    "startDate": "2024",
+    "tiles": [
+      "https://maps.ctmetro.org/server/rest/services/MetroCOG/MetroCOG_2024_Imagery/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://maps.ctmetro.org/server/rest/services/MetroCOG/MetroCOG_2024_Imagery/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Miami_OH_2023": {
     "attributionHtml": "<a href=\"https://www.miamicountyohio.gov/\" target=\"_blank\" rel=\"noopener\">Miami County, State of Ohio</a>",
@@ -5544,9 +5855,9 @@
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2026",
     "tiles": [
-      "https://imageserverintra.miamidade.gov/arcgis/rest/services/Woolpert2026/ImageServer/exportImage?f=image&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://imageserverintra.miamidade.gov/arcgis/rest/services/WGS1984_WebMercator/2026_Woolpert_WGS1984_WebMercator/ImageServer/exportImage?f=image&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://imageserverintra.miamidade.gov/arcgis/rest/services/Woolpert2026/ImageServer/exportImage?f=image&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://imageserverintra.miamidade.gov/arcgis/rest/services/WGS1984_WebMercator/2026_Woolpert_WGS1984_WebMercator/ImageServer/exportImage?f=image&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Miami-Dade_Ortho_Latest": {
     "attributionHtml": "<a href=\"https://gis-mdc.opendata.arcgis.com/pages/imagery\" target=\"_blank\" rel=\"noopener\">Miami-Dade County</a>",
@@ -5555,14 +5866,14 @@
     "availableProjections": [
       "EPSG:3857"
     ],
-    "endDate": "2022",
+    "endDate": "2025",
     "icon": "https://www.miamidade.gov/resources/global/images/md-logo-color.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2022",
+    "startDate": "2025",
     "tiles": [
-      "https://gisweb.miamidade.gov/arcgis/rest/services/MapCache/MDCImagery_WebMercator/MapServer/export?f=image&format=jpg&layers=show,6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://imageserverintra.miamidade.gov/arcgis/rest/services/MapCache/MDCImagery/MapServer/export?f=image&imageSR=3857format=jpg&layers=show:29&bbox={bbox-epsg-3857}&bboxSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gisweb.miamidade.gov/arcgis/rest/services/MapCache/MDCImagery_WebMercator/MapServer/export?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://imageserverintra.miamidade.gov/arcgis/rest/services/MapCache/MDCImagery/MapServer/export?f=image&imageSR={wkid}format=jpg&layers=show:29&bbox={bbox}&bboxSR={wkid}&size={width},{height}"
   },
   "Minnesota-Composite-Image-Service": {
     "attributionHtml": "<a href=\"https://www.mngeo.state.mn.us/chouse/wms/composite_image.html\" target=\"_blank\" rel=\"noopener\">MnGeo</a>",
@@ -5619,6 +5930,19 @@
       "https://www.ancgis.com/arcgis/rest/services/imagery_public/Photo_2024/MapServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://www.ancgis.com/arcgis/rest/services/imagery_public/Photo_2024/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "MOA_Aerial_2026": {
+    "attributionHtml": "<a href=\"https://moa-muniorg.hub.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Municipality of Anchorage GIS</a>",
+    "attributionText": "Municipality of Anchorage GIS",
+    "attributionUrl": "https://moa-muniorg.hub.arcgis.com/",
+    "endDate": "2026-06",
+    "icon": "https://cdn.ancgis.com/documents/logos/MOA.png",
+    "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/ak/MOA.pdf",
+    "startDate": "2026-06",
+    "tiles": [
+      "https://www.ancgis.com/arcgis/rest/services/imagery_public/Photo_2026/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://www.ancgis.com/arcgis/rest/services/imagery_public/Photo_2026/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Modesto_CA_2023": {
     "attributionHtml": "<a href=\"https://www.modestogov.com/\" target=\"_blank\" rel=\"noopener\">City of Modesto</a>",
@@ -5852,6 +6176,50 @@
     ],
     "urlTemplate": "https://mcgis4.monroecounty-fl.gov/public/rest/services/Images/Orthos2024/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
+  "Monroe_Ortho_2025": {
+    "attributionHtml": "<a href=\"https://www.monroecounty-fl.gov/174/GIS\" target=\"_blank\" rel=\"noopener\">Monroe County</a>",
+    "attributionText": "Monroe County",
+    "attributionUrl": "https://www.monroecounty-fl.gov/174/GIS",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2025",
+    "group": {
+      "id": "monroe-county-orthoimagery",
+      "label": "2025",
+      "name": "Monroe County Orthoimagery",
+      "order": 2
+    },
+    "icon": "https://www.arcgis.com/sharing/rest/community/groups/8587bed3e2fc4ea9be860a1b9e6d7f30/info/MC_Seal_65x65.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2025",
+    "tiles": [
+      "https://mcgis4.monroecounty-fl.gov/public/rest/services/Images/Orthos2025/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://mcgis4.monroecounty-fl.gov/public/rest/services/Images/Orthos2025/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Monroe_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.monroecounty-fl.gov/174/GIS\" target=\"_blank\" rel=\"noopener\">Monroe County</a>",
+    "attributionText": "Monroe County",
+    "attributionUrl": "https://www.monroecounty-fl.gov/174/GIS",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "monroe-county-orthoimagery",
+      "label": "2026",
+      "name": "Monroe County Orthoimagery",
+      "order": 3
+    },
+    "icon": "https://www.arcgis.com/sharing/rest/community/groups/8587bed3e2fc4ea9be860a1b9e6d7f30/info/MC_Seal_65x65.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://mcgis4.monroecounty-fl.gov/public/rest/services/Images/Orthos2026/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://mcgis4.monroecounty-fl.gov/public/rest/services/Images/Orthos2026/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
   "Montgomery_OH_2022": {
     "attributionHtml": "<a href=\"https://www.mcohio.org/\" target=\"_blank\" rel=\"noopener\">Montgomery County, State of Ohio</a>",
     "attributionText": "Montgomery County, State of Ohio",
@@ -6015,6 +6383,27 @@
     ],
     "urlTemplate": "https://maps.matsugov.us/imagery/rest/services/Imagery/Aerial_Mosaic_2025_SP_Dyn/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
   },
+  "MSB_Aerial_2026": {
+    "attributionHtml": "<a href=\"https://data1-msb.opendata.arcgis.com/pages/msb-aerial-imagery\" target=\"_blank\" rel=\"noopener\">Matanuska-Susitna Borough GIS Division</a>",
+    "attributionText": "Matanuska-Susitna Borough GIS Division",
+    "attributionUrl": "https://data1-msb.opendata.arcgis.com/pages/msb-aerial-imagery",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "msb-aerial-imagery-area-2",
+      "label": "2026",
+      "name": "MSB Aerial Imagery - Area 2",
+      "order": 2
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Alaska/Matanuska-Susitna_Borough/MSB_Aerial_Imagery",
+    "startDate": "2026",
+    "tiles": [
+      "https://maps.matsugov.us/imagery/rest/services/Imagery/_2026_Imagery_MSB_6in_9in/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&imageSR=3857&bboxSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://maps.matsugov.us/imagery/rest/services/Imagery/_2026_Imagery_MSB_6in_9in/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&imageSR={wkid}&bboxSR={wkid}&size={width},{height}"
+  },
   "Naples_FL_Ortho_2020": {
     "attributionHtml": "<a href=\"https://g.naplesgov.com/cityofnaplesgis2/\" target=\"_blank\" rel=\"noopener\">Collier County Property Appraiser’s Office, Naples GIS</a>",
     "attributionText": "Collier County Property Appraiser’s Office, Naples GIS",
@@ -6036,12 +6425,36 @@
     "attributionText": "Nassau County GIS",
     "attributionUrl": "https://www.nassauflpa.com/gis/",
     "endDate": "2023",
+    "group": {
+      "id": "nassau-county-orthoimagery",
+      "label": "2023",
+      "name": "Nassau County Orthoimagery",
+      "order": 0
+    },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023",
     "tiles": [
-      "https://maps.ncpafl.com/ncflpa_arcgis/rest/services/nassau/NassauAerials2023/MapServer/tile/{z}/{y}/{x}"
+      "https://maps.ncpafl.com/ncflpa_arcgis/rest/services/NassauAerials2023_ROK_tile/MapServer/tile/{z}/{y}/{x}"
     ],
-    "urlTemplate": "https://maps.ncpafl.com/ncflpa_arcgis/rest/services/nassau/NassauAerials2023/MapServer/tile/{zoom}/{y}/{x}"
+    "urlTemplate": "https://maps.ncpafl.com/ncflpa_arcgis/rest/services/NassauAerials2023_ROK_tile/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Nassau_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.nassauflpa.com/gis/\" target=\"_blank\" rel=\"noopener\">Nassau County GIS</a>",
+    "attributionText": "Nassau County GIS",
+    "attributionUrl": "https://www.nassauflpa.com/gis/",
+    "endDate": "2026",
+    "group": {
+      "id": "nassau-county-orthoimagery",
+      "label": "2026",
+      "name": "Nassau County Orthoimagery",
+      "order": 1
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://maps.ncpafl.com/ncflpa_arcgis/rest/services/NassauAerials2026_ROK/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://maps.ncpafl.com/ncflpa_arcgis/rest/services/NassauAerials2026_ROK/MapServer/tile/{zoom}/{y}/{x}"
   },
   "NC_Latest_Ortho_CIR": {
     "attributionHtml": "<a href=\"https://www.nconemap.gov/pages/imagery\" target=\"_blank\" rel=\"noopener\">NCCGIA, NC911 Board</a>",
@@ -6358,6 +6771,19 @@
     ],
     "urlTemplate": "https://stormscdn.ngs.noaa.gov/ec2501a-ob-n/{zoom}/{x}/{y}"
   },
+  "NOAA_Typhoon_Sinlaku": {
+    "attributionHtml": "<a href=\"https://www.ngs.noaa.gov/\" target=\"_blank\" rel=\"noopener\">NOAA National Geodetic Survey</a>",
+    "attributionText": "NOAA National Geodetic Survey",
+    "attributionUrl": "https://www.ngs.noaa.gov/",
+    "endDate": "2026-04-25",
+    "icon": "https://www.noaa.gov/themes/custom/noaa_guswds/images/noaa_digital_logo.svg",
+    "licenseUrl": "https://www.ngs.noaa.gov/disclaimer.html",
+    "startDate": "2026-04-25",
+    "tiles": [
+      "https://stormscdn.ngs.noaa.gov/20260425a-cap/{z}/{x}/{y}"
+    ],
+    "urlTemplate": "https://stormscdn.ngs.noaa.gov/20260425a-cap/{zoom}/{x}/{y}"
+  },
   "NOAA_West_2023": {
     "attributionHtml": "<a href=\"https://www.ngs.noaa.gov/\" target=\"_blank\" rel=\"noopener\">NOAA National Geodetic Survey</a>",
     "attributionText": "NOAA National Geodetic Survey",
@@ -6371,7 +6797,7 @@
     ],
     "urlTemplate": "https://stormscdn.ngs.noaa.gov/wc2301a-ob-n/{zoom}/{x}/{y}"
   },
-  "NOAA_West_2026": {
+  "NOAA_West_2026a": {
     "attributionHtml": "<a href=\"https://www.ngs.noaa.gov/\" target=\"_blank\" rel=\"noopener\">NOAA National Geodetic Survey</a>",
     "attributionText": "NOAA National Geodetic Survey",
     "attributionUrl": "https://www.ngs.noaa.gov/",
@@ -6383,6 +6809,19 @@
       "https://stormscdn.ngs.noaa.gov/wc2601a-ob-n/{z}/{x}/{y}"
     ],
     "urlTemplate": "https://stormscdn.ngs.noaa.gov/wc2601a-ob-n/{zoom}/{x}/{y}"
+  },
+  "NOAA_West_2026b": {
+    "attributionHtml": "<a href=\"https://www.ngs.noaa.gov/\" target=\"_blank\" rel=\"noopener\">NOAA National Geodetic Survey</a>",
+    "attributionText": "NOAA National Geodetic Survey",
+    "attributionUrl": "https://www.ngs.noaa.gov/",
+    "endDate": "2026",
+    "icon": "https://www.noaa.gov/themes/custom/noaa_guswds/images/noaa_digital_logo.svg",
+    "licenseUrl": "https://www.ngs.noaa.gov/disclaimer.html",
+    "startDate": "2026",
+    "tiles": [
+      "https://stormscdn.ngs.noaa.gov/wc2601b-ob-n/{z}/{x}/{y}"
+    ],
+    "urlTemplate": "https://stormscdn.ngs.noaa.gov/wc2601b-ob-n/{zoom}/{x}/{y}"
   },
   "NRCan-HRDEM-DSM": {
     "attributionHtml": "<a href=\"https://open.canada.ca/en/open-government-licence-canada\" target=\"_blank\" rel=\"noopener\">Contains information licensed under the Open Government Licence – Canada</a>",
@@ -6918,13 +7357,13 @@
     "availableProjections": [
       "EPSG:3857"
     ],
-    "endDate": "2023",
+    "endDate": "2025",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2023",
+    "startDate": "2025",
     "tiles": [
-      "https://ocgis4.ocfl.net/arcgis/rest/services/AGOL_Open_Data/MapServer/export?f=image&format=jpg&layers=show:57&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://vgispublic.ocpafl.org/server/rest/services/OCPA/Aerials2025/MapServer/export?f=image&format=jpg&layers=show:57&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://ocgis4.ocfl.net/arcgis/rest/services/AGOL_Open_Data/MapServer/export?f=image&format=jpg&layers=show:57&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://vgispublic.ocpafl.org/server/rest/services/OCPA/Aerials2025/MapServer/export?f=image&format=jpg&layers=show:57&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Oregon-OSIP-2022": {
     "attributionHtml": "<a href=\"https://geohub.oregon.gov/\" target=\"_blank\" rel=\"noopener\">State of Oregon</a>",
@@ -7454,25 +7893,6 @@
     ],
     "urlTemplate": "https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2025_3in/MapServer/tile/{zoom}/{y}/{x}"
   },
-  "Pinellas_Ortho_2023": {
-    "attributionHtml": "<a href=\"https://new-pinellas-egis.opendata.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Pinellas County</a>",
-    "attributionText": "Pinellas County",
-    "attributionUrl": "https://new-pinellas-egis.opendata.arcgis.com/",
-    "endDate": "2023",
-    "group": {
-      "id": "pinellas-county-orthoimagery",
-      "label": "2023",
-      "name": "Pinellas County Orthoimagery",
-      "order": 0
-    },
-    "icon": "https://pinellas.gov/wp-content/uploads/2020/10/cropped-favicon@4x-192x192.png",
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2023",
-    "tiles": [
-      "https://egis.pinellas.gov/gis/rest/services/Aerials/Aerials2023/ImageServer/tile/{z}/{y}/{x}"
-    ],
-    "urlTemplate": "https://egis.pinellas.gov/gis/rest/services/Aerials/Aerials2023/ImageServer/tile/{zoom}/{y}/{x}"
-  },
   "Pinellas_Ortho_2024": {
     "attributionHtml": "<a href=\"https://new-pinellas-egis.opendata.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Pinellas County</a>",
     "attributionText": "Pinellas County",
@@ -7482,7 +7902,7 @@
       "id": "pinellas-county-orthoimagery",
       "label": "2024",
       "name": "Pinellas County Orthoimagery",
-      "order": 1
+      "order": 0
     },
     "icon": "https://pinellas.gov/wp-content/uploads/2020/10/cropped-favicon@4x-192x192.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -7501,7 +7921,7 @@
       "id": "pinellas-county-orthoimagery",
       "label": "2025",
       "name": "Pinellas County Orthoimagery",
-      "order": 2
+      "order": 1
     },
     "icon": "https://pinellas.gov/wp-content/uploads/2020/10/cropped-favicon@4x-192x192.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
@@ -7510,6 +7930,25 @@
       "https://egis.pinellas.gov/gis/rest/services/Aerials2025/ImageServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://egis.pinellas.gov/gis/rest/services/Aerials2025/ImageServer/tile/{zoom}/{y}/{x}"
+  },
+  "Pinellas_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://new-pinellas-egis.opendata.arcgis.com/\" target=\"_blank\" rel=\"noopener\">Pinellas County</a>",
+    "attributionText": "Pinellas County",
+    "attributionUrl": "https://new-pinellas-egis.opendata.arcgis.com/",
+    "endDate": "2026",
+    "group": {
+      "id": "pinellas-county-orthoimagery",
+      "label": "2026",
+      "name": "Pinellas County Orthoimagery",
+      "order": 2
+    },
+    "icon": "https://pinellas.gov/wp-content/uploads/2020/10/cropped-favicon@4x-192x192.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://egis.pinellas.gov/gis/rest/services/Aerials/Aerials2026/ImageServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://egis.pinellas.gov/gis/rest/services/Aerials/Aerials2026/ImageServer/tile/{zoom}/{y}/{x}"
   },
   "Polk_Ortho_2023": {
     "attributionHtml": "<a href=\"https://www.polk-county.net/\" target=\"_blank\" rel=\"noopener\">Polk County, FL</a>",
@@ -7523,9 +7962,9 @@
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023",
     "tiles": [
-      "https://gis.polk-county.net/image/rest/services/Aerials/Aerial_2023/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://gis.polkfl.gov/image/rest/services/Aerials/Aerial_2023/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gis.polk-county.net/image/rest/services/Aerials/Aerial_2023/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://gis.polkfl.gov/image/rest/services/Aerials/Aerial_2023/ImageServer/exportImage?f=image&format=jpg&layers=show,6&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Port_Coquitlam_Addresses_2025": {
     "attributionHtml": "<a href=\"https://data-poco.hub.arcgis.com/pages/terms\" target=\"_blank\" rel=\"noopener\">Contains information licensed under the Open Government Licence - Port Coquitlam</a>",
@@ -8519,6 +8958,28 @@
     ],
     "urlTemplate": "https://maps.santaclaracounty.gov/image/rest/services/Imagery/OrthoImagery2025/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
+  "Santa_Clara_County_26w": {
+    "attributionHtml": "<a href=\"https://gis.santaclaracounty.gov/home\" target=\"_blank\" rel=\"noopener\">County of Santa Clara</a>",
+    "attributionText": "County of Santa Clara",
+    "attributionUrl": "https://gis.santaclaracounty.gov/home",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026-01-11",
+    "group": {
+      "id": "santa-clara-county-orthoimagery--Santa_Clara_County_22w",
+      "label": "Winter 2026",
+      "name": "Santa Clara County Orthoimagery",
+      "order": 3
+    },
+    "icon": "https://files.santaclaracounty.gov/2023-07/county-seal-black_0.svg",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/California#Publicly_Available_Data",
+    "startDate": "2025-11-26",
+    "tiles": [
+      "https://maps.santaclaracounty.gov/image/rest/services/Imagery/OrthoImagery2025/ImageServer/exportImage?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://maps.santaclaracounty.gov/image/rest/services/Imagery/OrthoImagery2025/ImageServer/exportImage?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
   "Santa_Rosa_CA_2022": {
     "attributionHtml": "<a href=\"https://www.srcity.org/\" target=\"_blank\" rel=\"noopener\">City of Santa Rosa</a>",
     "attributionText": "City of Santa Rosa",
@@ -8648,41 +9109,26 @@
     ],
     "urlTemplate": "https://www.sciotocountyengineer.org/arcgis/rest/services/Imagery/Imagery_2023/MapServer/tile/{zoom}/{y}/{x}"
   },
-  "Seminole_Ortho_2021": {
-    "attributionHtml": "<a href=\"https://maps2.scpafl.org/SCPAExternal/\" target=\"_blank\" rel=\"noopener\">Seminole County GIS</a>",
-    "attributionText": "Seminole County GIS",
-    "attributionUrl": "https://maps2.scpafl.org/SCPAExternal/",
-    "endDate": "2021",
-    "group": {
-      "id": "seminole-county-orthoimagery",
-      "label": "2021",
-      "name": "Seminole County Orthoimagery",
-      "order": 0
-    },
-    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
-    "startDate": "2021",
-    "tiles": [
-      "https://utility.arcgis.com/usrsvcs/servers/29aa5eb310654335b448551280f2fb89/rest/services/Aerials2021/MapServer/tile/{z}/{y}/{x}"
-    ],
-    "urlTemplate": "https://utility.arcgis.com/usrsvcs/servers/29aa5eb310654335b448551280f2fb89/rest/services/Aerials2021/MapServer/tile/{zoom}/{y}/{x}"
-  },
   "Seminole_Ortho_2023": {
     "attributionHtml": "<a href=\"https://maps2.scpafl.org/SCPAExternal/\" target=\"_blank\" rel=\"noopener\">Seminole County GIS</a>",
     "attributionText": "Seminole County GIS",
     "attributionUrl": "https://maps2.scpafl.org/SCPAExternal/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
     "endDate": "2023",
     "group": {
       "id": "seminole-county-orthoimagery",
       "label": "2023",
       "name": "Seminole County Orthoimagery",
-      "order": 1
+      "order": 0
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2023",
     "tiles": [
-      "https://utility.arcgis.com/usrsvcs/servers/21b825bd71554beeac06ffd4a8475038/rest/services/Aerials2023/MapServer/tile/{z}/{y}/{x}"
+      "https://utility.arcgis.com/usrsvcs/servers/21b825bd71554beeac06ffd4a8475038/rest/services/Aerials2023/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://utility.arcgis.com/usrsvcs/servers/21b825bd71554beeac06ffd4a8475038/rest/services/Aerials2023/MapServer/tile/{zoom}/{y}/{x}"
+    "urlTemplate": "https://utility.arcgis.com/usrsvcs/servers/21b825bd71554beeac06ffd4a8475038/rest/services/Aerials2023/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "Seminole_Ortho_2024": {
     "attributionHtml": "<a href=\"https://maps2.scpafl.org/SCPAExternal/\" target=\"_blank\" rel=\"noopener\">Seminole County GIS</a>",
@@ -8693,7 +9139,7 @@
       "id": "seminole-county-orthoimagery",
       "label": "2024",
       "name": "Seminole County Orthoimagery",
-      "order": 2
+      "order": 1
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2024",
@@ -8706,19 +9152,40 @@
     "attributionHtml": "<a href=\"https://maps2.scpafl.org/SCPAExternal/\" target=\"_blank\" rel=\"noopener\">Seminole County GIS</a>",
     "attributionText": "Seminole County GIS",
     "attributionUrl": "https://maps2.scpafl.org/SCPAExternal/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
     "endDate": "2025",
     "group": {
       "id": "seminole-county-orthoimagery",
       "label": "2025",
       "name": "Seminole County Orthoimagery",
-      "order": 3
+      "order": 2
     },
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
     "startDate": "2025",
     "tiles": [
-      "https://utility.arcgis.com/usrsvcs/servers/1cbe77ee7a0c40319d585f1eb5db357d/rest/services/Aerials2025/MapServer/tile/{z}/{y}/{x}"
+      "https://utility.arcgis.com/usrsvcs/servers/1cbe77ee7a0c40319d585f1eb5db357d/rest/services/Aerials2025/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://utility.arcgis.com/usrsvcs/servers/1cbe77ee7a0c40319d585f1eb5db357d/rest/services/Aerials2025/MapServer/tile/{zoom}/{y}/{x}"
+    "urlTemplate": "https://utility.arcgis.com/usrsvcs/servers/1cbe77ee7a0c40319d585f1eb5db357d/rest/services/Aerials2025/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Seminole_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://maps2.scpafl.org/SCPAExternal/\" target=\"_blank\" rel=\"noopener\">Seminole County GIS</a>",
+    "attributionText": "Seminole County GIS",
+    "attributionUrl": "https://maps2.scpafl.org/SCPAExternal/",
+    "endDate": "2026",
+    "group": {
+      "id": "seminole-county-orthoimagery",
+      "label": "2026",
+      "name": "Seminole County Orthoimagery",
+      "order": 3
+    },
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/Florida#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://utility.arcgis.com/usrsvcs/servers/c4251cfe39c240bfb72e5cf9fdd05403/rest/services/Aerials2026/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://utility.arcgis.com/usrsvcs/servers/c4251cfe39c240bfb72e5cf9fdd05403/rest/services/Aerials2026/MapServer/tile/{zoom}/{y}/{x}"
   },
   "Seneca_OH_2023": {
     "attributionHtml": "<a href=\"https://senecacountyohio.gov/\" target=\"_blank\" rel=\"noopener\">Seneca County, State of Ohio</a>",
@@ -8896,6 +9363,25 @@
     ],
     "urlTemplate": "https://tiles.arcgis.com/tiles/SCn6czzcqKAFwdGU/arcgis/rest/services/Aerial2025_WGS84/MapServer/tile/{zoom}/{y}/{x}"
   },
+  "Solano_CA_2026": {
+    "attributionHtml": "<a href=\"https://www.solanocounty.gov/\" target=\"_blank\" rel=\"noopener\">Solano County</a>",
+    "attributionText": "Solano County",
+    "attributionUrl": "https://www.solanocounty.gov/",
+    "endDate": "2026",
+    "group": {
+      "id": "solano-county-orthoimagery--Solano_CA_2023",
+      "label": "2026",
+      "name": "Solano County Orthoimagery",
+      "order": 2
+    },
+    "icon": "https://www.solanocounty.gov/static/CF_Main_Color_logo_3x.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/California#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://tiles.arcgis.com/tiles/SCn6czzcqKAFwdGU/arcgis/rest/services/Aerial2026_WGS84_ESRI_Aux/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://tiles.arcgis.com/tiles/SCn6czzcqKAFwdGU/arcgis/rest/services/Aerial2026_WGS84_ESRI_Aux/MapServer/tile/{zoom}/{y}/{x}"
+  },
   "Sonoma_CA_2025": {
     "attributionHtml": "<a href=\"https://sonomacounty.gov/\" target=\"_blank\" rel=\"noopener\">Sonoma County</a>",
     "attributionText": "Sonoma County",
@@ -8917,6 +9403,12 @@
     "attributionText": "City of Stockton",
     "attributionUrl": "https://stocktonca.gov/",
     "endDate": "2023",
+    "group": {
+      "id": "city-of-stockton-orthoimagery",
+      "label": "2023",
+      "name": "City of Stockton Orthoimagery",
+      "order": 0
+    },
     "icon": "https://cms3.revize.com/revize/stockton/_assets_/images/logo.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/California#Publicly_Available_Data",
     "startDate": "2023",
@@ -8924,6 +9416,28 @@
       "https://gisportal.stocktonca.gov/arcgis2/rest/services/BaseMaps/Aerials_2023/MapServer/tile/{z}/{y}/{x}"
     ],
     "urlTemplate": "https://gisportal.stocktonca.gov/arcgis2/rest/services/BaseMaps/Aerials_2023/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Stockton_CA_2026": {
+    "attributionHtml": "<a href=\"https://stocktonca.gov/\" target=\"_blank\" rel=\"noopener\">City of Stockton</a>",
+    "attributionText": "City of Stockton",
+    "attributionUrl": "https://stocktonca.gov/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "city-of-stockton-orthoimagery",
+      "label": "2026",
+      "name": "City of Stockton Orthoimagery",
+      "order": 1
+    },
+    "icon": "https://cms3.revize.com/revize/stockton/_assets_/images/logo.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/California#Publicly_Available_Data",
+    "startDate": "2026",
+    "tiles": [
+      "https://gisportal.stocktonca.gov/arcgis2/rest/services/BaseMaps/Aerials_2026/MapServer/export?f=image&format=jpg&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://gisportal.stocktonca.gov/arcgis2/rest/services/BaseMaps/Aerials_2026/MapServer/export?f=image&format=jpg&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "StratMap20_NC_6in_Balmorhea_Davis_Mountians": {
     "attributionHtml": "<a href=\"https://tnris.org/stratmap/\" target=\"_blank\" rel=\"noopener\">Strategic Mapping Program (StratMap). Balmorhea & Davis Mountain State Parks Imagery/Lidar</a>",
@@ -9106,21 +9620,68 @@
     ],
     "urlTemplate": "https://gis.toronto.ca/arcgis/rest/services/basemap/cot_ortho/MapServer/tile/{zoom}/{y}/{x}"
   },
-  "Union_Ortho_2019": {
+  "Union_Ortho_2023": {
+    "attributionHtml": "<a href=\"https://www.unioncountync.gov/government/departments-f-p/gis-mapping\" target=\"_blank\" rel=\"noopener\">Union County GIS</a>",
+    "attributionText": "Union County GIS",
+    "attributionUrl": "https://www.unioncountync.gov/government/departments-f-p/gis-mapping",
+    "endDate": "2023",
+    "group": {
+      "id": "union-county-orthoimagery",
+      "label": "2023",
+      "name": "Union County Orthoimagery",
+      "order": 0
+    },
+    "icon": "https://www.unioncountync.gov/Project/Contents/Main/_gfx/cmn/logo.svg",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/North_Carolina/Union_County_GIS",
+    "startDate": "2023",
+    "tiles": [
+      "https://ucwater.unioncountync.gov/image/rest/services/orthos/orthos_2023/MapServer/tile/{z}/{y}/{x}"
+    ],
+    "urlTemplate": "https://ucwater.unioncountync.gov/image/rest/services/orthos/orthos_2023/MapServer/tile/{zoom}/{y}/{x}"
+  },
+  "Union_Ortho_2025": {
     "attributionHtml": "<a href=\"https://www.unioncountync.gov/government/departments-f-p/gis-mapping\" target=\"_blank\" rel=\"noopener\">Union County GIS</a>",
     "attributionText": "Union County GIS",
     "attributionUrl": "https://www.unioncountync.gov/government/departments-f-p/gis-mapping",
     "availableProjections": [
       "EPSG:3857"
     ],
-    "endDate": "2019",
+    "endDate": "2025",
+    "group": {
+      "id": "union-county-orthoimagery",
+      "label": "2025",
+      "name": "Union County Orthoimagery",
+      "order": 1
+    },
     "icon": "https://www.unioncountync.gov/Project/Contents/Main/_gfx/cmn/logo.svg",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/North_Carolina/Union_County_GIS",
-    "startDate": "2019",
+    "startDate": "2025",
     "tiles": [
-      "https://gis-image1.unioncountync.gov/arcgis/rest/services/GoMapsOrthos/Orthos2019/MapServer/export?f=image&format=jpg&layers=show,0&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+      "https://atlas.unioncountync.gov/image/rest/services/Orthos2025_NotCached/ImageServer/exportImage?f=image&format=jpg&layers=&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
     ],
-    "urlTemplate": "https://gis-image1.unioncountync.gov/arcgis/rest/services/GoMapsOrthos/Orthos2019/MapServer/export?f=image&format=jpg&layers=show,0&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+    "urlTemplate": "https://atlas.unioncountync.gov/image/rest/services/Orthos2025_NotCached/ImageServer/exportImage?f=image&format=jpg&layers=&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
+  },
+  "Union_Ortho_2026": {
+    "attributionHtml": "<a href=\"https://www.unioncountync.gov/government/departments-f-p/gis-mapping\" target=\"_blank\" rel=\"noopener\">Union County GIS</a>",
+    "attributionText": "Union County GIS",
+    "attributionUrl": "https://www.unioncountync.gov/government/departments-f-p/gis-mapping",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "group": {
+      "id": "union-county-orthoimagery",
+      "label": "2026",
+      "name": "Union County Orthoimagery",
+      "order": 2
+    },
+    "icon": "https://www.unioncountync.gov/Project/Contents/Main/_gfx/cmn/logo.svg",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/North_Carolina/Union_County_GIS",
+    "startDate": "2026",
+    "tiles": [
+      "https://atlas.unioncountync.gov/image/rest/services/Orthos2026_NotCached/ImageServer/exportImage?f=image&format=jpg&layers=&bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=256,256"
+    ],
+    "urlTemplate": "https://atlas.unioncountync.gov/image/rest/services/Orthos2026_NotCached/ImageServer/exportImage?f=image&format=jpg&layers=&bbox={bbox}&bboxSR={wkid}&imageSR={wkid}&size={width},{height}"
   },
   "US_Forest_Service_roads": {
     "tiles": [
@@ -9576,5 +10137,21 @@
       "https://wcohgis.woodcountyohio.gov/arcgis/rest/services/Services_for_Web_Apps/Wood_2023_Orthoimagery/ImageServer/exportImage?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
     ],
     "urlTemplate": "https://wcohgis.woodcountyohio.gov/arcgis/rest/services/Services_for_Web_Apps/Wood_2023_Orthoimagery/ImageServer/exportImage?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
+  },
+  "WVGISTC_Leaf_Off_Mosaic": {
+    "attributionHtml": "<a href=\"https://wvgis.wvu.edu/\" target=\"_blank\" rel=\"noopener\">West Virginia GIS Technical Center</a>",
+    "attributionText": "West Virginia GIS Technical Center",
+    "attributionUrl": "https://wvgis.wvu.edu/",
+    "availableProjections": [
+      "EPSG:3857"
+    ],
+    "endDate": "2026",
+    "icon": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/wv/WVGIS.png",
+    "licenseUrl": "https://osmlab.github.io/editor-layer-index/sources/north-america/us/wv/WVGIS.jpg",
+    "startDate": "2018",
+    "tiles": [
+      "https://services.wvgis.wvu.edu/arcgis/rest/services/Imagery_BaseMaps_EarthCover/wv_imagery_WVGISTC_leaf_off_mosaic/MapServer/export?f=image&format=jpg&imageSR=3857&bboxSR=3857&bbox={bbox-epsg-3857}&size=256,256"
+    ],
+    "urlTemplate": "https://services.wvgis.wvu.edu/arcgis/rest/services/Imagery_BaseMaps_EarthCover/wv_imagery_WVGISTC_leaf_off_mosaic/MapServer/export?f=image&format=jpg&imageSR={wkid}&bboxSR={wkid}&bbox={bbox}&size={width},{height}"
   }
 }

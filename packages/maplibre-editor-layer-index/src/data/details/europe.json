@@ -4101,9 +4101,9 @@
     "icon": "https://wiki.openstreetmap.org/w/images/f/fd/Geoportal2.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/Geoportal.gov.pl",
     "tiles": [
-      "https://integracja.gugik.gov.pl/cgi-bin/KrajowaIntegracjaBazDanychObiektowTopograficznych?BBOX={bbox-epsg-3857}&CRS=EPSG:3857&FORMAT=image/jpeg&HEIGHT=256&LAYERS=bdot&REQUEST=GetMap&SERVICE=WMS&STYLES=&VERSION=1.3.0&WIDTH=256"
+      "https://integracja.gugik.gov.pl/cgi-bin/KrajowaIntegracjaBazDanychObiektowTopograficznych?language=pol&FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=bdot&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
-    "urlTemplate": "https://integracja.gugik.gov.pl/cgi-bin/KrajowaIntegracjaBazDanychObiektowTopograficznych?BBOX={bbox}&CRS={proj}&FORMAT=image/jpeg&HEIGHT={height}&LAYERS=bdot&REQUEST=GetMap&SERVICE=WMS&STYLES=&VERSION=1.3.0&WIDTH={width}"
+    "urlTemplate": "https://integracja.gugik.gov.pl/cgi-bin/KrajowaIntegracjaBazDanychObiektowTopograficznych?language=pol&FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=bdot&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
   "Geoportal2-PL-boundaries-of-communes_WMS": {
     "attributionHtml": "<a href=\"https://www.geoportal.gov.pl/\" target=\"_blank\" rel=\"noopener\">Główny Urząd Geodezji i Kartografii</a>",
@@ -6089,17 +6089,41 @@
     ],
     "urlTemplate": "https://geoserveis.icgc.cat/icc_mapesmultibase/utm/wms/service?LAYERS=topo&STYLES=&CRS={proj}&BBOX={bbox}&FORMAT=image/jpeg&WIDTH={width}&HEIGHT={height}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
-  "IDEIB": {
+  "IDEIB-mapa": {
     "attributionHtml": "Infraestructura de Dades Espacials de les Illes Balears",
     "attributionText": "Infraestructura de Dades Espacials de les Illes Balears",
     "availableProjections": [
-      "EPSG:3857",
-      "EPSG:4230",
-      "EPSG:4258",
+      "CRS:84",
       "EPSG:4326",
-      "EPSG:23031",
+      "EPSG:25831"
+    ],
+    "licenseUrl": "https://ideib.caib.es/cataleg/srv/cat/catalog.search#/metadata/A62E26D1-4D81-4A5B-BE6C-799C4DD2F389",
+    "tiles": [
+      "https://ideib.caib.es/geoserveis/services/public/GOIB_MapaBase_IB/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=0&STYLES=&FORMAT=image/png&TRANSPARENT=true&WIDTH=256&HEIGHT=256&CRS=EPSG:3857&BBOX={bbox-epsg-3857}"
+    ],
+    "urlTemplate": "https://ideib.caib.es/geoserveis/services/public/GOIB_MapaBase_IB/MapServer/WMSServer?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&LAYERS=0&STYLES=&FORMAT=image/png&TRANSPARENT=true&WIDTH={width}&HEIGHT={height}&CRS={proj}&BBOX={bbox}"
+  },
+  "IDEIB-orto": {
+    "attributionHtml": "Infraestructura de Dades Espacials de les Illes Balears",
+    "attributionText": "Infraestructura de Dades Espacials de les Illes Balears",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:4326",
       "EPSG:25831",
-      "EPSG:32631"
+      "EPSG:25828",
+      "EPSG:25829",
+      "EPSG:25830",
+      "EPSG:32628",
+      "EPSG:32629",
+      "EPSG:32630",
+      "EPSG:32631",
+      "EPSG:4258",
+      "EPSG:3857",
+      "EPSG:102100",
+      "EPSG:4230",
+      "EPSG:23029",
+      "EPSG:23030",
+      "EPSG:23031"
     ],
     "licenseUrl": "https://ideib.caib.es/cataleg/srv/cat/catalog.search#/metadata/B9DFC897-064E-4004-8DF4-1CB3C2CA8E78",
     "tiles": [
@@ -7142,12 +7166,36 @@
       "name": "Kanton Basel-Stadt",
       "order": 2
     },
-    "licenseUrl": "https://www.geo.bs.ch/nutzung/nutzungsbedingungen.html",
+    "licenseUrl": "https://www.bs.ch/bvd/grundbuch-und-vermessungsamt/geo/anwendungen/agb",
     "startDate": "2023-05",
     "tiles": [
       "https://wms.geo.bs.ch/?LAYERS=OF_TrueOrthofoto2023Mai&STYLES=&FORMAT=image/jpeg&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
     ],
     "urlTemplate": "https://wms.geo.bs.ch/?LAYERS=OF_TrueOrthofoto2023Mai&STYLES=&FORMAT=image/jpeg&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+  },
+  "KTBASELSTADT2026": {
+    "attributionHtml": "Geodaten Kanton Basel-Stadt",
+    "attributionText": "Geodaten Kanton Basel-Stadt",
+    "availableProjections": [
+      "EPSG:2056",
+      "EPSG:3857",
+      "EPSG:4258",
+      "EPSG:4326",
+      "CRS:84"
+    ],
+    "endDate": "2026-03",
+    "group": {
+      "id": "kanton-basel-stadt",
+      "label": "2026",
+      "name": "Kanton Basel-Stadt",
+      "order": 3
+    },
+    "licenseUrl": "https://www.bs.ch/bvd/grundbuch-und-vermessungsamt/geo/anwendungen/agb",
+    "startDate": "2026-03",
+    "tiles": [
+      "https://wms.geo.bs.ch/?LAYERS=OF_TrueOrthofoto2026Maerz&STYLES=&FORMAT=image/jpeg&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
+    ],
+    "urlTemplate": "https://wms.geo.bs.ch/?LAYERS=OF_TrueOrthofoto2026Maerz&STYLES=&FORMAT=image/jpeg&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
   },
   "kystverket-navigasjon": {
     "attributionHtml": "<a href=\"https://www.kystverket.no/\" target=\"_blank\" rel=\"noopener\">© Kystverket</a>",
@@ -13140,6 +13188,30 @@
     ],
     "urlTemplate": "https://powiatrzeszowski.geoportal2.pl/map/wms/wms.php?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap&LAYERS=budynki,EBT,EBU&STYLES=&SRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
+  "Saarland-DGM-shaded-relief": {
+    "attributionHtml": "<a href=\"https://www.saarland.de/lvgl/DE/home\" target=\"_blank\" rel=\"noopener\">© GeoBasis DE/LVGL-SL (2025)</a>",
+    "attributionText": "© GeoBasis DE/LVGL-SL (2025)",
+    "attributionUrl": "https://www.saarland.de/lvgl/DE/home",
+    "availableProjections": [
+      "EPSG:3034",
+      "EPSG:3857",
+      "EPSG:4258",
+      "EPSG:4326",
+      "EPSG:25832",
+      "EPSG:25833",
+      "EPSG:31466",
+      "EPSG:31467",
+      "EPSG:31468"
+    ],
+    "endDate": "2025-07-10",
+    "icon": "https://osmlab.github.io/editor-layer-index/sources/europe/de/Saarland.png",
+    "licenseUrl": "https://wiki.openstreetmap.org/wiki/DE:Permissions/DGM_Shaded_Relief_Saarland",
+    "startDate": "2025-07-10",
+    "tiles": [
+      "https://geoportal.saarland.de/freewms/dgm?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap&LAYERS=sl_shaded_relief_2025&STYLES=&SRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    ],
+    "urlTemplate": "https://geoportal.saarland.de/freewms/dgm?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap&LAYERS=sl_shaded_relief_2025&STYLES=&SRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+  },
   "Saarland-DOP20": {
     "attributionHtml": "© Saarländer Landesamt für Vermessung, Geoinformation und Landentwicklung - dl-de/by-2-0 (https://www.govdata.de/dl-de/by-2-0)",
     "attributionText": "© Saarländer Landesamt für Vermessung, Geoinformation und Landentwicklung - dl-de/by-2-0 (https://www.govdata.de/dl-de/by-2-0)",
@@ -13151,7 +13223,7 @@
       "EPSG:25832",
       "EPSG:31466"
     ],
-    "icon": "https://osmlab.github.io/editor-layer-index/sources/europe/de/Saarland-DOP20.png",
+    "icon": "https://osmlab.github.io/editor-layer-index/sources/europe/de/Saarland.png",
     "licenseUrl": "https://wiki.openstreetmap.org/wiki/DE:Permissions/Luftbild_Saarland",
     "tiles": [
       "https://geoportal.saarland.de/freewms/truedop?LAYERS=sl_dop20_rgb&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&FORMAT=image/png&WIDTH=256&HEIGHT=256&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
@@ -13293,6 +13365,26 @@
     ],
     "urlTemplate": "https://siemianowice.geoportal2.pl/map/wms/wms.php?FORMAT=image/png&transparent=true&VERSION=1.1.1&SERVICE=WMS&REQUEST=GetMap&LAYERS=budynki,drogi,adresy,ulice&STYLES=&SRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
   },
+  "SITNA-base": {
+    "attributionHtml": "SITNA - Gobierno de Navarra / Nafarroako Gobernua",
+    "attributionText": "SITNA - Gobierno de Navarra / Nafarroako Gobernua",
+    "availableProjections": [
+      "CRS:84",
+      "EPSG:3042",
+      "EPSG:3857",
+      "EPSG:4230",
+      "EPSG:4258",
+      "EPSG:4326",
+      "EPSG:23030",
+      "EPSG:25830",
+      "EPSG:32630"
+    ],
+    "licenseUrl": "https://geoportal.navarra.es/idena/servicios",
+    "tiles": [
+      "https://idena.navarra.es/ogc/ows?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=mapaBase&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
+    ],
+    "urlTemplate": "https://idena.navarra.es/ogc/ows?FORMAT=image/jpeg&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=mapaBase&STYLES=&CRS={proj}&WIDTH={width}&HEIGHT={height}&BBOX={bbox}"
+  },
   "SITNA-catastro": {
     "attributionHtml": "SITNA - Gobierno de Navarra / Nafarroako Gobernua",
     "attributionText": "SITNA - Gobierno de Navarra / Nafarroako Gobernua",
@@ -13307,7 +13399,7 @@
       "EPSG:25830",
       "EPSG:32630"
     ],
-    "licenseUrl": "https://geoportal.navarra.es/es/idena/servicios",
+    "licenseUrl": "https://geoportal.navarra.es/idena/servicios",
     "tiles": [
       "https://idena.navarra.es/ogc/ows?FORMAT=image/png&TRANSPARENT=TRUE&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap&LAYERS=catastro&STYLES=&CRS=EPSG:3857&WIDTH=256&HEIGHT=256&BBOX={bbox-epsg-3857}"
     ],
@@ -13327,7 +13419,7 @@
       "EPSG:25830",
       "EPSG:32630"
     ],
-    "licenseUrl": "https://geoportal.navarra.es/es/idena/servicios",
+    "licenseUrl": "https://geoportal.navarra.es/idena/servicios",
     "tiles": [
       "http://idena.navarra.es/ogc/ows?LAYERS=ortofoto_maxima_actualidad&STYLES=&CRS=EPSG:3857&BBOX={bbox-epsg-3857}&FORMAT=image/jpeg&WIDTH=256&HEIGHT=256&VERSION=1.3.0&SERVICE=WMS&REQUEST=GetMap"
     ],

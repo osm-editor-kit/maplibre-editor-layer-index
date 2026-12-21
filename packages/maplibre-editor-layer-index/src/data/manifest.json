@@ -5,13 +5,13 @@
       "bing": 1,
       "wms_endpoint": 17
     },
-    "geometries": 1006,
+    "geometries": 1015,
     "geometryShards": 7,
-    "published": 1762,
-    "upstream": 1780
+    "published": 1793,
+    "upstream": 1811
   },
-  "generatedAt": "2026-12-15T01:26:06.037Z",
+  "generatedAt": "2026-12-21T15:00:00.418Z",
   "source": "https://osmlab.github.io/editor-layer-index/imagery.geojson",
-  "sourceCommit": "42e9a9b6f9f82184da2b4199f1cb489402fddc8d",
-  "sourceVersion": "W/\"6b1f7206-68534b\""
+  "sourceCommit": "69252c24566f21bee8ccbe4ca0e55bb1ade90831",
+  "sourceVersion": "W/\"6b28c6c5-69e08a\""
 }
