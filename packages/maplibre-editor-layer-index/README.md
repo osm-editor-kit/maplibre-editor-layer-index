@@ -28,8 +28,13 @@ The package is ESM; `require()` works on Node 22+.
 
 ## Usage
 
-There are four entry points: `/react` (hook), `/maplibre` (add and remove helpers), `/oam`
-([OpenAerialMap, live](#openaerialmap-live)) and the root (everything framework-agnostic).
+| Entry point                          | What it is for                                                                   |
+| ------------------------------------ | -------------------------------------------------------------------------------- |
+| root                                 | ELI: find layers, load them, build MapLibre specs. Framework-agnostic.           |
+| `/react`                             | The same, plus hooks for react-map-gl.                                           |
+| `/maplibre`                          | Add and remove an ELI layer in maplibre-gl.                                      |
+| `/oam`                               | [OpenAerialMap, live](#openaerialmap-live). Independent of ELI.                  |
+| `/backgrounds`, `/backgrounds/react` | [Background picker](#background-picker): mix ELI with your own and private maps. |
 
 ### react-map-gl
 
@@ -75,9 +80,13 @@ as a list and renders the one the user picks.
 Keep `<Source>` and `<Layer>` as siblings, as react-map-gl recommends, rather than nesting the layer
 inside the source.
 
-The hook also returns `status`: `'loading'` while data is fetched, `'ready'`, or `'error'` when a
-data chunk failed to load. It retries on the next map move, and `layers` keeps its last value in the
-meantime.
+To render one stored layer, `useEliLayer(id)` returns it with its tile URLs, or `null` while it
+loads and when ELI does not have the id. When its data cannot be loaded, it stays `null` and the
+hook tries again.
+
+`useEditorLayerIndex` also returns `status`: `'loading'` while data is fetched, `'ready'`, or
+`'error'` when a data chunk failed to load. It retries on the next map move, and `layers` keeps its
+last value in the meantime.
 
 | Option           | Default     | Purpose                                                                      |
 | ---------------- | ----------- | ---------------------------------------------------------------------------- |
@@ -290,9 +299,99 @@ if (image) {
 - There is no documented rate limit. Search when the map stops moving, not on every frame, and
   abort the previous request.
 
+## Background picker
+
+ELI is one source of backgrounds. A picker often offers more: the plain basemap, maps of your app,
+and tile URLs people add themselves. `/backgrounds` has the logic for that mix; the list, the form
+and the buttons stay with you. It is separate from the ELI entries: `/backgrounds` never loads the
+ELI index, so you can use it early, e.g. to read the page URL. `/backgrounds/react` adds the
+component that renders any of them, ELI layers included.
+
+```tsx
+import {
+  readPrivateRasters,
+  resolveBackground,
+  type RasterBackground,
+} from '@osm-editor-kit/maplibre-editor-layer-index/backgrounds'
+import { BackgroundLayer } from '@osm-editor-kit/maplibre-editor-layer-index/backgrounds/react'
+
+const rasters: RasterBackground[] = [
+  { id: 'survey-2014', name: 'Survey 2014', tiles: ['https://…/{z}/{x}/{y}.png'], maxzoom: 21 },
+]
+
+// `id` is what you store or put into the page URL, e.g. ?background=Berlin-2024
+const background = resolveBackground(id, {
+  basemapId: 'none', // the default
+  rasters,
+  privateRasters: readPrivateRasters('my-app-private-rasters'),
+})
+
+// inside <Map>
+<BackgroundLayer background={background} beforeId="first-label-layer" />
+```
+
+`background.kind` is `basemap`, `raster`, `private` or `eli`. No id means the basemap, and so does a
+private id this browser does not have, e.g. from a link someone else shared. Any other id is taken
+for an ELI id, also `oam:…`: images from `/oam` are not part of this picker.
+
+`<BackgroundLayer>` renders nothing for the basemap, while an ELI layer loads, when ELI does not have
+the id, and when the layer needs an [API key](#api-keys) you did not pass, so the basemap stays
+visible. It also takes `paint`,
+`apiKeys`, `pixelRatio` and `id` (of source and layer, default `eli-background`). To render the
+layer yourself, use `useEliLayer(id)` from `/react` for ELI layers and
+`getBackgroundSourceSpec(background.raster)` for the others.
+
+> [!WARNING]
+> Never use `background` as the id of your own layer, here or in any `<Layer>`. Most basemap styles
+> already have a layer of that id. react-map-gl then updates the layer of the style instead of
+> adding yours, and removes it on unmount.
+
+Without `beforeId` the imagery goes on top of everything the map shows at that moment, your data
+layers included. With it, the layer must exist in the current style: MapLibre does not add a layer
+when its `beforeId` is missing.
+
+### Private rasters
+
+A private raster is `{ id, title, url }`. Its URL often holds an API key, so keep it in the browser
+and share only the id.
+
+```ts
+const problem = checkPrivateRasterUrl(url)
+// null, { reason: 'not-https' } or { reason: 'missing-placeholders', missing: ['{y}'] }
+
+const existing = readPrivateRasters('my-app-private-rasters')
+const raster = {
+  id: newPrivateRasterId(existing), // 'private-k3x9ab'
+  title: title || defaultPrivateRasterTitle(url), // host and path, without the query
+  url: url.trim(),
+}
+writePrivateRasters('my-app-private-rasters', [...existing, raster])
+```
+
+You word the messages, in the language of your app. The store helpers are optional: they read and
+write a plain list in `localStorage` and do not fail when the browser blocks it. Keep the list in
+your state as well, since nothing rerenders after a write. With server rendering, read it in an
+effect, as the server has no list.
+
+A key inside the path of the URL stays in the default title, so let people edit the title.
+
+`shortBackgroundLabel(name)` makes a label for a small button, such as a favourite: the last year in
+the name (`2024`), else the shortened name (`Bing aeri…`).
+
+| Export                                                       | Purpose                                                   |
+| ------------------------------------------------------------ | --------------------------------------------------------- |
+| `resolveBackground(id, options?)`                            | Basemap, app-own raster, private raster or ELI layer.     |
+| `getBackgroundSourceSpec(raster)`                            | MapLibre source spec of an app-own or private raster.     |
+| `shortBackgroundLabel(name, maxLength?)`                     | A short label for a small button.                         |
+| `newPrivateRasterId(existing)` / `isPrivateRasterId(id)`     | Create and recognise `private-…` ids.                     |
+| `checkPrivateRasterUrl(url)`                                 | What is wrong with a tile URL template, or `null`.        |
+| `defaultPrivateRasterTitle(url)`                             | Title without the parts of the URL that often hold a key. |
+| `readPrivateRasters(key)` / `writePrivateRasters(key, list)` | The list in `localStorage`.                               |
+
 ## API overview
 
-All of these are exported from the root entry. `/react` re-exports them next to the hook.
+All of these are exported from the root entry. `/react` re-exports them next to its hooks,
+`useEditorLayerIndex` and `useEliLayer`. `/oam` and `/backgrounds` have their own sections.
 
 | Export                                                     | Purpose                                                                   |
 | ---------------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -344,8 +443,8 @@ dropped.
 
 ## Versioning
 
-The package follows [semantic versioning](https://semver.org/) for its code: the exports of the
-four entry points and their types. A breaking change there is a major release.
+The package follows [semantic versioning](https://semver.org/) for its code: the exports of all
+entry points and their types. A breaking change there is a major release.
 
 The data is not part of that promise. The weekly patch releases add, change and remove layers as
 ELI does, so a layer id can disappear: `getLayer(id)` then returns `undefined`. Handle that when

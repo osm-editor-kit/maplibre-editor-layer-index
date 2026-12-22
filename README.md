@@ -3,7 +3,8 @@
 Use the OSM [Editor Layer Index](https://github.com/osmlab/editor-layer-index) (ELI) as background /
 imagery layers in **[react-map-gl](https://visgl.github.io/react-map-gl/)** (primary) and
 **[maplibre-gl-js](https://maplibre.org/)** (raw JS). The package gives you the **layer list** and
-**viewport filtering**; you keep full control of styling.
+**viewport filtering**, plus separate helpers for a background picker that mixes ELI with your own
+maps; you keep full control of styling.
 
 > [!NOTE]
 > Claude Opus 5.5 wrote and reviewed the code of this package. [@tordans](https://github.com/tordans) specified what it should do and tested and verified its user-facing behavior.

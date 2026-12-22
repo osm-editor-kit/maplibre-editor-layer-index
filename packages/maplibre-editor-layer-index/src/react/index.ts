@@ -110,6 +110,7 @@ export function useEditorLayerIndex(
   return { layers, status }
 }
 
+export { useEliLayer } from './use-eli-layer'
 export {
   applyWmsPixelRatio,
   eliSourceId,

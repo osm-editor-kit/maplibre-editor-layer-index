@@ -24,6 +24,8 @@ export default defineConfig({
     'react/index': 'src/react/index.ts',
     'maplibre/index': 'src/maplibre/index.ts',
     'oam/index': 'src/oam/index.ts',
+    'backgrounds/index': 'src/backgrounds/index.ts',
+    'backgrounds/react': 'src/backgrounds/react.tsx',
   },
   format: ['esm'],
   dts: true,
