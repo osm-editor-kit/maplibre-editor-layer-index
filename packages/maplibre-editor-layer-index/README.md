@@ -81,8 +81,8 @@ Keep `<Source>` and `<Layer>` as siblings, as react-map-gl recommends, rather th
 inside the source.
 
 To render one stored layer, `useEliLayer(id)` returns it with its tile URLs, or `null` while it
-loads and when ELI does not have the id. When its data cannot be loaded, it stays `null` and the
-hook tries again.
+loads and when ELI does not have the id. When its data cannot be loaded, it stays `null`: the
+hook makes three attempts within a few seconds, then tries again when the browser is back online.
 
 `useEditorLayerIndex` also returns `status`: `'loading'` while data is fetched, `'ready'`, or
 `'error'` when a data chunk failed to load. It retries on the next map move, and `layers` keeps its
@@ -334,9 +334,9 @@ const background = resolveBackground(id, {
 private id this browser does not have, e.g. from a link someone else shared. Any other id is taken
 for an ELI id, also `oam:…`: images from `/oam` are not part of this picker.
 
-`<BackgroundLayer>` renders nothing for the basemap, while an ELI layer loads, when ELI does not have
-the id, and when the layer needs an [API key](#api-keys) you did not pass, so the basemap stays
-visible. It also takes `paint`,
+`<BackgroundLayer>` renders nothing for the basemap, while an ELI layer loads or when its data cannot be
+loaded, when ELI does not have the id, and when the layer needs an [API key](#api-keys) you did not
+pass, so the basemap stays visible. It also takes `paint`,
 `apiKeys`, `pixelRatio` and `id` (of source and layer, default `eli-background`). To render the
 layer yourself, use `useEliLayer(id)` from `/react` for ELI layers and
 `getBackgroundSourceSpec(background.raster)` for the others.
