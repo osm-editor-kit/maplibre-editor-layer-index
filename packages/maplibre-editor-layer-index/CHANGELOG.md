@@ -1,5 +1,14 @@
 # @osm-editor-kit/maplibre-editor-layer-index
 
+## 1.1.2
+
+### Patch Changes
+
+- Update Editor Layer Index data ([`69252c2`](https://github.com/osmlab/editor-layer-index/commit/69252c24566f21bee8ccbe4ca0e55bb1ade90831) → [`09c5687`](https://github.com/osmlab/editor-layer-index/commit/09c5687ffcc0ea286bd00c95cd94bec34608a5d1), [compare](https://github.com/osmlab/editor-layer-index/compare/69252c24566f21bee8ccbe4ca0e55bb1ade90831...09c5687ffcc0ea286bd00c95cd94bec34608a5d1)).
+
+  Upstream commits:
+  - [`09c5687`](https://github.com/osmlab/editor-layer-index/commit/09c5687ffcc0ea286bd00c95cd94bec34608a5d1) Bump imagehash from 4.3.2 to 5.0.3 ([#3147](https://github.com/osmlab/editor-layer-index/pull/3147))
+
 ## 1.1.1
 
 ### Patch Changes
